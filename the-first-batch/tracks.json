@@ -1,7 +1,7 @@
 {
   "album": "The First Batch",
   "band": "Chillsbury Doughboys (CBDB)",
-  "updated": "2026-11-11",
+  "updated": "2026-12-09",
   "canvas_px": 6704,
   "dough_hex": "#E9D3A8",
   "paper_hex": "#F5EEDC",
@@ -2081,8 +2081,8 @@
   },
   "album_cover_explore": {
     "catalog": "CBDB 00",
-    "status": "album cover final: photo and record label only, no type overlay (Josh, Nov 9 2026). Back cover built as the Album Back component 342:2163, instance 342:2277",
-    "next": "Josh drops master v1 and render A into Album Cover / Masters on Drive and exports the boards",
+    "status": "album cover final: R3-4 Slumped frame 440:521 on the Album Cover page. Cover, Post and Story exported to Drive Dec 9 2026",
+    "next": "Replace the Story 9:16 and Post 4:5 copies if Josh edits 440:521",
     "rounds": [
       {
         "round": 1,
@@ -2413,12 +2413,51 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "rounds 1 to 3 missed. Josh's freewrite (Nov 11 2026) reframes it as nostalgia vs truth in a 1995 home with a leftover 70s kitchen. Brief written for a new session to speculate concepts"
+    "kitchen_status": "rounds 1 to 3 missed. Josh's freewrite (Nov 11 2026) reframes it as nostalgia vs truth in a 1995 home with a leftover 70s kitchen. Brief written for a new session to speculate concepts",
+    "release_set": {
+      "figma_page": "409:15501",
+      "section": "444:63",
+      "cover": "440:521",
+      "post": "444:64",
+      "story": "444:131",
+      "note": "Josh's R3-4 Slumped cover frame 440:521 (render hash c8158ba82e79ba94435459005827474aecc6ebf9, Pinwheel rim label) moved into section 444:63 on the Album Cover page Dec 9 2026 without changing it. Post 4:5 is an Album Post 4:5 instance with a scaled copy of the cover in the Sleeve Photo slot, so edits to 440:521 do not flow to it. Story 9:16 is a 540 x 960 paper frame holding a 0.75 copy of the post, centered in the story safe zone. The old album section 118:9 now sits on Archive",
+      "drive": {
+        "cover": "1cgcc_kfmuNti9rvdd5E8-OBwmQaWSdNZ",
+        "post": "13rYuj6BRnyIuBUrJpSdRiKTw51cS3JLJ",
+        "story": "11nG8yIJe7VFHvgCd0Id-I4Lts5QtqOtX"
+      }
+    }
   },
   "album_runtime": "43:02",
   "mastered_audio_folder": "17rqigfYrTnIf0SJz0oqu1odB_fKWpkKW",
   "spec_sheet_metadata": "Figma 330:2057, Track metadata section on the spec sheet 118:160",
   "release_metadata_sheet": "https://docs.google.com/spreadsheets/d/1kpnBcBHrMWddA_0_E6mdZLtekzb4KOFhCd7dQjkwMXo",
   "release_date": "TBD, before end of 2026",
-  "release_metadata_sheet_note": "Josh removed the Subhead column from the release metadata sheet Nov 9 2026. Subheads live only in Figma (track/subhead) and tracks.json. Keep them out of the sheet"
+  "release_metadata_sheet_note": "Josh removed the Subhead column from the release metadata sheet Nov 9 2026. Subheads live only in Figma (track/subhead) and tracks.json. Keep them out of the sheet",
+  "release_package": {
+    "date": "2026-12-09",
+    "note": "Launch exports from Figma, all JPG q95 sRGB. Cover 1:1 3000 square, Post 4:5 1440 x 1800, Canvas or Story 9:16 1080 x 1920. Names like 'CBDB 01 Deluge · Cover 1_1.jpg'. CBDB 04 Suavecita files carry '· placeholder' (type on color, no photo). The Nov 9 2026 PNG exports still sit in 1x1 and 4x5 Assets in Release-Ready: the Drive connector cannot trash files it did not make, Josh deletes them by hand",
+    "release_ready_folder": "1bjF_kV1oQbdUEl4g5F5Ik9_32ptTex_z",
+    "release_ready": {
+      "track_art": "1g-RHVswNtj1Jp1VKjKmd3OZwDprvnKfB",
+      "1x1": "1LEAmdAp1eYpxqAxPhlMnuLP7ME7w_aoQ",
+      "4x5": "1YRQcCBG082X619HFFAwpbjIN4N97ziMv",
+      "9x16": "1jmIEqIHUgLDaOBgGsHMuEdOW8HXqoKjz",
+      "photos": "1ZHkRbllldnsja0GnEm_pQdRZnqgRDuO8",
+      "album_art": "1O_Ti6onaJIo_XLUqlt85D-oA8oCl_Q87",
+      "brand": "1yvWCBpvQsx_D5sLc8Y9RStYzP9LXI9nN"
+    },
+    "band_shared_album_folder": "1Yp3vkOXf9b-SJVgxiQUFXs3ZxWYH6Xsy",
+    "band_copy": {
+      "root": "1JEdEa7Wje89phASJEQRPx6IcALMz0MMg",
+      "readme_doc": "1mRemHZTtBgbQQMpVyH_pE1PxPKCsNJZVLGPkVAeFaxI",
+      "1x1": "1p_FqPX_CVoHfo_kQYq_uwtF0QOTSJSoG",
+      "4x5": "1z3Tz1MwRXL9QCVCQtzkQ783XEd0iZg7j",
+      "9x16": "1w7_jgTeGLsrt2itAl8BhsnnA6Y2ym0j4",
+      "photos": "1eXIofVCpUFmHA9jFrQvF_LJUWzvf4Y4f",
+      "album_art": "1LHHbWrnS-1x8GLuB5Hi3mFOndgJErNEE",
+      "brand": "1yjzpYyzwoSIDjQ2of3GaFz4v9WG4L4bv"
+    },
+    "band_copy_note": "Band copy skips the superseded Nov 9 2026 PNGs and puts the older album photo masters under 03 Album Art / Earlier album photo (not the release cover)"
+  }
 }
