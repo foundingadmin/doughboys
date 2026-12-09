@@ -8,6 +8,8 @@ Brand, Album Art, then **Release Marketing** `365:3276`, a hub page whose index 
 
 - **Stickers** · Round 1 `360:15` (4 × 6 promo sheets A Bakery Counter, B Fall Catalog, C Street Team), Round 2 `365:784` (D Facts and name tags sheet, E Gold Seal foil emboss run with its run spec), parked print stickers `273:4231` (Cassette sticker component `256:208`, moved from Merch Nov 9 2026). Sheets are drawn at 150 px per inch, 600 × 900, magenta dash for the kiss cut, grey dash for the 0.125 in safe line.
 
+- **Album Cover** page `409:15501` (Dec 9 2026) · section CBDB 00 · The First Batch `444:63` holds the release cover frame `440:521` (Josh's R3-4 Slumped, export JPG 3000), Post 4:5 `444:64` (Album Post instance, scaled copy of the cover in the Sleeve Photo slot) and Story 9:16 `444:131` (paper frame, post scaled 0.75 and centered). The Post and Story hold copies, so re-place them if 440:521 changes. The older album section `118:9` now lives on Archive.
+
 ## Structure
 
 **Variables** (Kit page)
