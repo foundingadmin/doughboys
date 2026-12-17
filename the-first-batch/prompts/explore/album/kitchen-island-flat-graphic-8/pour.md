@@ -1,0 +1,7 @@
+Keep this exact illustration from the first image: the same kitchen, the same camera, the same flat graphic style, every object and every color exactly as it is: Cherry back wall, Butter side walls, Tangerine cabinets, Lime fridge with the Blueberry boombox, the bowl tower (Bubblegum, Mint, Cherry, Grape, Butter), the small TV, the Blueberry range, the Grape island counter, the flour, eggs, butter, cookie trays and the tangled mixer. Change only the dough and batter.
+
+The big rolled sheet of dough on the counter becomes a thick soft slab with sagging edges and swoop shading, not a flat cutout. The batter drips down the bowl tower, the dough under the boombox and the drip from the TV all get the same swoop shading and heavier, thicker folds, like the pours in the second image.
+
+Shade every bit of dough exactly like the second image, three close-ups of the dough in this set: flat Dough #E9D3A8 with long sharp tapered swoops of a slightly deeper warm tan and a few deeper caramel slivers, following the folds and the direction it flows, pointed at both ends like screen print brush strokes, a few short crescents where it folds over an edge, fine grain, a hard flat Ink #2A2522 shadow where it meets a surface. Thick, soft, heavy, glossy-free dough that sags and pools. No round spots, no circles, no blob cells, no outlines. The dough stays Dough colored. Copy only the dough from the second image, never its devices, speakers or keypads.
+
+No other changes. Square frame.

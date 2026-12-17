@@ -3265,6 +3265,31 @@
         "04-suavecita": 0.6
       },
       "status": "Josh's set, still explore, nothing locked into assets/photos"
+    },
+    "dough_pours": {
+      "date": "Dec 17 2026",
+      "board": "488:1960",
+      "ask": "Josh: none of the new Show Me Your Love frames look good, the TV needs better dough too, and that dough texture in the kitchen shot too",
+      "ref": "the-first-batch/reference/flat-graphic-set/dough-pours-sheet.png (boombox, Spice, flip phone pours)",
+      "sources": "the-first-batch/reference/flat-graphic-set/set-dec17/",
+      "prompts": [
+        "the-first-batch/prompts/explore/09-show-me-your-love/flat-graphic-pour/pour.md",
+        "the-first-batch/prompts/explore/06-determinator/flat-graphic-pour/pour.md",
+        "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-8/pour.md"
+      ],
+      "frames": "18, per row 3 Lite then 3 Flash",
+      "cost_usd": 0.91,
+      "my_picks": {
+        "09-show-me-your-love": 6,
+        "06-determinator": 10,
+        "00-album": 18
+      },
+      "runner_up": {
+        "09-show-me-your-love": 3,
+        "06-determinator": 11,
+        "00-album": 16
+      },
+      "status": "waiting on Josh, nothing locked"
     }
   }
 }
