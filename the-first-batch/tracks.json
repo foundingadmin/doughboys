@@ -1009,6 +1009,44 @@
           "9"
         ],
         "known_miss": "ground came out pale blush, not a full Cherry field",
+        "josh_notes": "the phone. #2. much more red in the background to match the set, better placed dough, keep the phone real, no hallucinations (Dec 17 2026)"
+      },
+      "flat_graphic_flip_phone_2": {
+        "date": "2026-12-17",
+        "ask": "Josh's flip phone 2 with a full Cherry ground, better dough, a real phone",
+        "source": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone-2/source-flip-phone-frame-2.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "frames_run": 18,
+        "cost_usd": 0.6,
+        "colors": {
+          "ground": "#C77171",
+          "floor": "#D48A8A",
+          "phone": "#9E4C4C",
+          "phone_shadow": "#7A3A3A"
+        },
+        "ground_dE_vs_cherry": {
+          "1": 2.8,
+          "2": 2.5,
+          "3": 8.8,
+          "4": 21.1,
+          "5": 16.4,
+          "6": 22.1,
+          "7": 3.1,
+          "8": 2.4,
+          "9": 12.8
+        },
+        "note": "a first pass turned the phone black and was dropped; the rerun named exact hexes",
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-flip-phone-2/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone-2/contact-sheet-v2.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "481:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-flip-phone-2-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "1"
+        ],
         "josh_notes": ""
       }
     },
@@ -3109,7 +3147,7 @@
     "josh": "these are sick! ... I love the texture on the tv vcr combo. The clear lid on the vinyl player. the texture in the boom box speakers. the texture around the screen on the portable gaming system (Dec 17 2026)",
     "current_picks": "the-first-batch/reference/flat-graphic-set/pick-NN-track.png (Josh's eight picks, Dec 17 2026)",
     "style_bible": "the-first-batch/reference/flat-graphic-set/style-bible.png (TV, boombox, TV dough crop, Josh's close-ups of the console bezel halftone, turntable lid speckle, Traycee screen and speaker halftone)",
-    "dough_language": "flat Dough #E9D3A8, three or four soft darker Dough cells, a thin darker underside, a soft flat shadow",
+    "dough_language": "Josh, Dec 17 2026: the boombox dough. Flat Dough #E9D3A8 with long sharp tapered swoops of a slightly deeper warm tan that follow the folds and the flow, pointed at both ends, three to six per mass, short crescents where it folds over an edge, a hard flat Ink shadow beneath. Never round dark spots or circular cells. Reference: reference/flat-graphic-set/dough-swoops-boombox-closeup.png",
     "texture_language": "a gradient halftone dot screen that fades out, a fine speckle fade on one edge, two or three spots per cover",
     "cohesion_board": "478:2010",
     "cohesion_review": "the-first-batch/review/00-set/figma-flat-graphic-cohesion-board.png",
@@ -3126,6 +3164,21 @@
       "08-mancub": "19",
       "09-show-me-your-love": "23"
     },
-    "josh_notes": ""
+    "josh_notes": "",
+    "dough_swoops_board": "482:1960",
+    "dough_swoops_review": "the-first-batch/review/00-set/figma-flat-graphic-dough-swoops-board.png",
+    "dough_swoops_contact_sheet": "the-first-batch/explore/00-set/flat-graphic-dough-swoops/contact-sheet.jpg",
+    "dough_swoops_prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-dough-swoops/dough-swoops.md",
+    "dough_swoops_cost_usd": 0.8,
+    "dough_swoops_claude_picks": {
+      "02-spice": "3",
+      "03-bopkins": "4",
+      "04-suavecita": "9",
+      "05-traycee": "12",
+      "06-determinator": "14",
+      "07-boombap": "17",
+      "08-mancub": "20",
+      "09-show-me-your-love": "22"
+    }
   }
 }

@@ -1,0 +1,5 @@
+Keep this exact illustration from the first image: the same device, the same composition, the same colors, the same background, the same textures. Change only the dough: the dough bulging out of the tape slot.
+
+Redraw the dough exactly in the style of the second image, a close-up of the boombox cover in this set. Keep the dough's silhouette and placement, but replace any round dark spots or blob shaped cells with the second image's shading: long sharp tapered swoops of a slightly darker warm Dough shade that follow the folds and the direction the dough flows, pointed at both ends like brush strokes in a screen print, three to six swoops per mass, a few short curved crescents where the dough folds over an edge. The base is flat Dough #E9D3A8, the swoops a slightly deeper warm tan, a fine grain over both. Under the dough, a hard flat Ink #2A2522 shadow shape where it meets the device or the floor, like the second image. No round spots, no circles, no outlines. The dough stays Dough colored.
+
+No other changes. No people, no hands, no logos, no readable text. Square frame.
