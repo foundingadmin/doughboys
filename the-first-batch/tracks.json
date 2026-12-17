@@ -3234,6 +3234,37 @@
         "09-show-me-your-love": 24
       },
       "status": "waiting on Josh's picks, nothing locked"
+    },
+    "josh_set_dec17": {
+      "date": "Dec 17 2026",
+      "josh": "Heres what I like!",
+      "josh_layout": "the-first-batch/reference/flat-graphic-set/josh-set-picks-dec17.webp",
+      "board": "486:1960",
+      "files": "the-first-batch/reference/flat-graphic-set/set-dec17/ (each ground shifted to its brand hex with pipeline/ground_match.py)",
+      "picks": {
+        "01-deluge": "favorite",
+        "02-spice": "swoops 2 edit 2",
+        "03-bopkins": "favorite",
+        "04-suavecita": "swoops 2 edit 8 (flip phone)",
+        "05-traycee": "favorite",
+        "06-determinator": "favorite",
+        "07-boombap": "favorite",
+        "08-mancub": "favorite",
+        "09-show-me-your-love": "favorite (still round dough spots; swoops 2 edit 24 is the alternative)",
+        "00-album": "kitchen round 7 frame 2"
+      },
+      "josh_tile_ground_dE": {
+        "02-spice": 1.5,
+        "03-bopkins": 3.0,
+        "05-traycee": 2.8,
+        "08-mancub": 3.3,
+        "01-deluge": 1.7,
+        "07-boombap": 0.8,
+        "06-determinator": 1.4,
+        "09-show-me-your-love": 9.7,
+        "04-suavecita": 0.6
+      },
+      "status": "Josh's set, still explore, nothing locked into assets/photos"
     }
   }
 }
