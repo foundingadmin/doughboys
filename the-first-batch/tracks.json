@@ -409,7 +409,7 @@
           "1",
           "5"
         ],
-        "josh_notes": ""
+        "josh_notes": "Josh: niiiice (Dec 17 2026)"
       }
     },
     {
@@ -1148,7 +1148,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Sunday Light on a Sticky Floor"
+      "subhead_mood_line": "Sunday Light on a Sticky Floor",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Mint, pale Mint machines, Bondi screen",
+        "source": "the-first-batch/reference/05-traycee/05-traycee-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/05-traycee/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/05-traycee/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:1960",
+        "review": "the-first-batch/review/05-traycee/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "3",
+          "4",
+          "6"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "06",
@@ -1373,7 +1392,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Locked In and Leaning Forward"
+      "subhead_mood_line": "Locked In and Leaning Forward",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Blueberry, deep Blueberry TV, Bondi glow",
+        "source": "the-first-batch/reference/06-determinator/06-determinator-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/06-determinator/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/06-determinator/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2010",
+        "review": "the-first-batch/review/06-determinator/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "3",
+          "1"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "07",
@@ -1629,7 +1667,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Late, Low and Not Sorry"
+      "subhead_mood_line": "Late, Low and Not Sorry",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Tangerine, Cherry 6:30 LED",
+        "source": "the-first-batch/reference/07-boombap/07-boombap-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/07-boombap/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/07-boombap/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2060",
+        "review": "the-first-batch/review/07-boombap/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "4",
+          "8",
+          "3"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "08",
@@ -1876,7 +1933,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Small Hours, Wide Eyes"
+      "subhead_mood_line": "Small Hours, Wide Eyes",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Lime, pale Lime console, Cherry buttons",
+        "source": "the-first-batch/reference/08-mancub/08-mancub-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/08-mancub/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/08-mancub/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2110",
+        "review": "the-first-batch/review/08-mancub/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "5",
+          "2",
+          "7"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "09",
@@ -2165,7 +2241,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Every Door Left Open on the Way Out"
+      "subhead_mood_line": "Every Door Left Open on the Way Out",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). Talkboy yellow on a golden Butter ground (Josh: make the Talkboy yellow now that the Walkman is purple). First run with the boombox ref turned it into a boombox; rerun used Bopkins 4 as the style ref",
+        "source": "the-first-batch/reference/09-show-me-your-love/09-show-me-your-love-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "prompts": "the-first-batch/prompts/explore/09-show-me-your-love/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/09-show-me-your-love/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2160",
+        "review": "the-first-batch/review/09-show-me-your-love/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "9"
+        ],
+        "josh_notes": ""
+      }
     }
   ],
   "figma_review_page": "128:77",
