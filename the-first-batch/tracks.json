@@ -990,6 +990,26 @@
           "3"
         ],
         "josh_notes": ""
+      },
+      "flat_graphic_flip_phone": {
+        "date": "2026-12-17",
+        "ask": "Josh: red could also be an old school 1990s silver flip phone done up in Bondi red (read as Cherry) (Dec 17 2026). Drawn generic, no brand",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-flip-phone/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "480:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-flip-phone-board.png",
+        "claude_picks": [
+          "2",
+          "1",
+          "9"
+        ],
+        "known_miss": "ground came out pale blush, not a full Cherry field",
+        "josh_notes": ""
       }
     },
     {
