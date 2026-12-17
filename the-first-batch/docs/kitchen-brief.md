@@ -156,3 +156,7 @@ Josh's new reference (`reference/00-album/kitchen-island-ref-josh.webp`): a 1995
 ## Island round 2 · Dec 17 2026
 
 Josh: "build 9 that have just SOME of the devices from the track covers that make sense for the scene." Nine frames on [board 457:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=457-14), each two to four devices telling one story (the reference three, radio morning, after school, parents' kitchen, kids' pockets, round 1 frame 5 thinned, only tapes, one quiet pour, four corners). The turntable and tower PC sit out every frame, they don't belong in a 1995 kitchen. Claude picks 3 (after school), then 7 and 8.
+
+## Island round 3 · Dec 17 2026
+
+Josh picked round 2 frame 4, parents' kitchen: "4, but remove the clock on the kitchen island." Three Flash edits on [board 459:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=459-14). All three removed it cleanly. The sill clock radio stays, so the set is boombox, TV VCR and clock radio. Claude picks 2, the least drift from frame 4.

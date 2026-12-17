@@ -2373,6 +2373,31 @@
           "7",
           "8"
         ],
+        "josh_notes": "4, but remove the clock on the kitchen island (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 3",
+        "date": "2026-12-17",
+        "concept": "Island round 2 frame 4 (parents' kitchen: boombox, TV VCR, clock radio) with the clock radio and its dough removed from the island. The clock radio on the sill stays (Josh, Dec 17 2026)",
+        "source": "work/00-album/kitchen-island-r2/04-parents-kitchen/01.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 3,
+        "cost_usd": 0.2,
+        "drift_from_source_mean_abs": {
+          "1": 5.8,
+          "2": 2.6,
+          "3": 2.8
+        },
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-3/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-3/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "459:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r3-board.png",
+        "claude_picks": [
+          "2",
+          "3"
+        ],
         "josh_notes": ""
       }
     ],
@@ -2477,7 +2502,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Island round 2 (Dec 17 2026): nine Flash frames with two to four devices each on board 457:14. Waiting on Josh's pick",
+    "kitchen_status": "Island round 3 (Dec 17 2026): round 2 frame 4 with the island clock removed, three Flash edits on board 459:14. Waiting on Josh's pick",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",
