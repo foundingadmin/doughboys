@@ -145,3 +145,10 @@ Rank them, recommend one, and say what each risks getting wrong.
 > The American dream today vs the pining for it then.
 >
 > Yesterday anthropomorphized with it's real cracks brought to the surface. Overcorrected into an emotional composition of disarray and turmoil. Bizarre offbeat elements scattered throughout the unusual scene which yield more curious questions than answers as to what happened. That perfect memory stolen and washed of its veneer, leaving behind a mystifying rendition we refuse to concede to and recognize as reality. Instead furthering the denial by convincing ourselves this must be the perversion. Our warm middle class kitchen staged to confuse us with an existence which never happened. Bring back our vision of nostaliga. Perfectly perfect. No cracks in sight. Every bobble back exactly where we manufactured it. Refusal to look for what we might remember.
+
+## Island round 1 · Dec 17 2026
+
+Josh's new reference (`reference/00-album/kitchen-island-ref-josh.webp`): a 1995 kitchen with orange tile, an avocado fridge and range, a boombox on the fridge, a TV, a wall phone, cookies on a tray and a Walkman on a stool. His ask, in his words: "I'd like lowres renders of a kitchen like this where the surface closest to the camera is a kitchen island. Around the kitchen are every item from the track covers, with dough coming out of them similar to the track cover too." This overrides the no dough piles mandatory for the island rounds (Josh, Dec 17 2026).
+
+- Nine Flash frames on [board 455:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=455-14) on the Album Cover page. A edit of the reference (1 to 3), B the reference plus a 3 by 3 grid of the nine covers as a second ref (4 to 6), C text only and a little wider (7 to 9). Prompts in `prompts/explore/album/kitchen-island-round-1/`.
+- Claude picks 5, then 8 and 3. The cover grid ref is what makes the devices match their covers. Straight on, the island still reads as the reference's bar; an angled camera (3, 8) sells it as an island.

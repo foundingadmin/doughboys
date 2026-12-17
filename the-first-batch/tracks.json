@@ -1,7 +1,7 @@
 {
   "album": "The First Batch",
   "band": "Chillsbury Doughboys (CBDB)",
-  "updated": "2026-12-09",
+  "updated": "2026-12-17",
   "canvas_px": 6704,
   "dough_hex": "#E9D3A8",
   "paper_hex": "#F5EEDC",
@@ -2310,6 +2310,33 @@
           "before 3 with 5"
         ],
         "josh_notes": ""
+      },
+      {
+        "round": "kitchen island 1",
+        "date": "2026-12-17",
+        "concept": "Josh's 1995 kitchen reference with the surface closest to the camera as a kitchen island, every track cover device around the kitchen with dough coming out of it like its cover. Overrides the brief's no dough piles rule for this round (Josh, Dec 17 2026)",
+        "reference": "the-first-batch/reference/00-album/kitchen-island-ref-josh.webp",
+        "covers_grid": "the-first-batch/reference/00-album/kitchen-island-covers-grid.jpg (finals 01 to 09 in album order, Suavecita from its source)",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A edit of Josh's reference (1 to 3)",
+          "B A plus the 3 by 3 cover grid as a second ref (4 to 6)",
+          "C text only, slightly wider room (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "455:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r1-board.png",
+        "claude_picks": [
+          "5",
+          "8",
+          "3"
+        ],
+        "josh_notes": ""
       }
     ],
     "pick": {
@@ -2413,7 +2440,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "rounds 1 to 3 missed. Josh's freewrite (Nov 11 2026) reframes it as nostalgia vs truth in a 1995 home with a leftover 70s kitchen. Brief written for a new session to speculate concepts",
+    "kitchen_status": "Island round 1 (Dec 17 2026): nine Flash frames on board 455:14, Josh's reference kitchen with all nine track devices and their cover dough. Waiting on Josh's pick",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",
