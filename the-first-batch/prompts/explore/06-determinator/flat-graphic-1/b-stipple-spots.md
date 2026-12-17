@@ -1,0 +1,8 @@
+Redraw the photograph in the first image as a flat graphic illustration in the exact style of the second and third images, which are a matched set: mid century flat shapes with no outlines, simple geometry, hard flat shadows, a fine printed paper grain, a few small spots of dense print texture, raw dough drawn as flat Dough #E9D3A8 shapes with two or three slightly darker soft shade cells inside each shape. Match their density: big calm color fields, just enough detail to read each part, texture only in a few spots. Use the second and third images for style, density and dough shading only. Do not copy their objects, colors or layout.
+
+Keep the first image's composition exactly: the small TV VCR combo at a slight three quarter angle, its screen a glowing blank blue, the tape slot below the screen with an overstuffed soft bulge of raw dough sagging out of it down to the floor, vents on the side, a power light at the lower right. Plain seamless backdrop.
+
+Color: a monochrome scene built from Blueberry #6C8DCE, like the monochrome blue of the boombox in the second image. The backdrop is Blueberry with the floor a slightly lighter Blueberry tint. The TV body is a deep Blueberry shade toward Ink #2A2522. The screen glows Bondi #65B8E5 with a lighter center. One tiny Cherry #C77171 power light. The device and the backdrop sit far apart in value so the device never blends into the ground. The floor is a Blueberry tint, never white. The dough is the warm color. No colors outside the album palette.
+Texture: a fine worn stamp stipple in three small spots: the side vents and the screen glow and one patch of floor shadow.
+
+No people, no hands, no logos, no brand names, no readable text, no numbers on any dial or label. Square frame.

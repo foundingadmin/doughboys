@@ -1,0 +1,3 @@
+Keep this exact illustration: the same boombox, the same composition, the same flat graphic style with no outlines, the same colors, the same dough pouring out of both tape doors into the puddle. Change only the level of detail. The second image is the kitchen illustration this boombox has to sit beside as a set. Match its level of detail exactly: simplify the boombox until its shapes, shading and small parts feel as simple as the objects in the second image. Use the second image for detail level only, do not copy anything from it.
+
+Keep every color exactly as it is in the first image. No new colors. No people, no hands, no logos, no brand names, no readable text, no numbers. Square frame.

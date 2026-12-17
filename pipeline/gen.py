@@ -17,15 +17,16 @@ Model ids change. Defaults below are what we used in Oct 2026; confirm with `mod
 import argparse, base64, json, math, os, sys, time, urllib.request, urllib.error
 
 API = "https://generativelanguage.googleapis.com/v1beta"
-EXPLORE_MODEL = os.environ.get("TFB_EXPLORE_MODEL", "gemini-3.1-flash-image-preview")   # Flash for explore, Josh Nov 8 2026
+EXPLORE_MODEL = os.environ.get("TFB_EXPLORE_MODEL", "gemini-3.1-flash-lite-image")   # Lite for explore, half the cost of Flash (Josh, Dec 17 2026)
 RENDER_MODEL = os.environ.get("TFB_RENDER_MODEL", "gemini-3-pro-image-preview")
 # Estimated USD per image at list price, for the spend log. Check ai.google.dev/pricing if they move.
-PRICE = {("pro", "1K"): 0.134, ("pro", "2K"): 0.134, ("pro", "4K"): 0.24, ("flash", "1K"): 0.067, ("flash", "2K"): 0.067, ("flash", "4K"): 0.15}
+# Checked Dec 17 2026: Flash $0.045 at 512, $0.067 at 1K, $0.101 at 2K. Lite $0.0336 at 1K. 2.5 Flash about $0.039 (shuts down Mar 15 2027).
+PRICE = {("pro", "1K"): 0.134, ("pro", "2K"): 0.134, ("pro", "4K"): 0.24, ("flash", "512"): 0.045, ("flash", "1K"): 0.067, ("flash", "2K"): 0.101, ("flash", "4K"): 0.151, ("lite", "1K"): 0.0336, ("lite", "2K"): 0.0504, ("lite", "4K"): 0.113, ("25flash", "1K"): 0.039}
 SPEND = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "the-first-batch", "spend.csv")
 
 
 def log_spend(model, size, what, approval=""):
-    tier = "flash" if "flash" in model else "pro"
+    tier = "lite" if "lite" in model else "25flash" if "2.5-flash" in model else "flash" if "flash" in model else "pro"
     est = PRICE.get((tier, size), 0.24)
     new = not os.path.exists(SPEND)
     with open(SPEND, "a") as f:

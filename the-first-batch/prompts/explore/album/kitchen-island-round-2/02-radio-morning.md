@@ -1,0 +1,11 @@
+Keep this exact photograph from the first image: the same 1995 kitchen with its 1970s orange tile, teak cabinets, avocado refrigerator and range, window with the white picket fence, wall phone with its coiled cord, kids' drawings on the refrigerator, warm golden afternoon light, the same camera position and lens. Change only what is described.
+
+The wooden bar in the foreground becomes a kitchen island, the surface closest to the camera. Remove the magazine and the fruit bowl. Keep the single tray of golden cookies on a cooling rack in the center of the island. Remove the old TV and the small digital clock unless they are replaced below.
+
+The second image is a grid of nine product photos. Only 3 of those devices are in this kitchen (the family radio corner). Match each one's exact shape, color and details and the shape of the soft pale oatmeal beige bread dough coming out of it. Ignore the colored backdrops of the grid. Leave every other device in the grid out of the photograph.
+
+- A silver dual cassette boombox on top of the refrigerator, both tape doors stuffed with dough, one spilling more, the dough slumping into a wide flat pool across the refrigerator top.
+- A dark brown 1985 bedside digital clock radio with a slatted wood grain top and red led digits on the window sill, a thick blanket of dough draped over its top and hanging down one end.
+- A yellow sports walkman standing upright on the island left of the cookies, its tape door open and pinched on a fat lobe of dough sagging out the left side, small orange foam headphones beside it.
+
+The dough is matte, smooth skinned, heavy and soft, resting still. Never pink, never wet, never stringy, never alive. Each device fully in frame and easy to recognize, the rest of the kitchen uncluttered. Nothing is in motion. No people, no hands, no logos, no brand names, no readable text. Orange ceramic tile, no wallpaper. 35mm film, Kodak Gold warmth, fine grain, square frame.

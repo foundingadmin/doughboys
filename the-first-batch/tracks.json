@@ -1,7 +1,7 @@
 {
   "album": "The First Batch",
   "band": "Chillsbury Doughboys (CBDB)",
-  "updated": "2026-11-11",
+  "updated": "2026-12-17",
   "canvas_px": 6704,
   "dough_hex": "#E9D3A8",
   "paper_hex": "#F5EEDC",
@@ -111,7 +111,58 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "The Kind of Rain You Stay Out In"
+      "subhead_mood_line": "The Kind of Rain You Stay Out In",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: recreate the Deluge cover in the flat graphic style on the Track Covers page, variations of the brand blue (Dec 17 2026)",
+        "source": "the-first-batch/reference/01-deluge/01-deluge-cover-source-for-flat-graphic.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "frames": 6,
+        "cost_usd": 0.4,
+        "directions": [
+          "A faithful simple shapes (1 to 3)",
+          "B minimal core shapes (4 to 6)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/01-deluge/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/01-deluge/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "471:2757",
+        "review": "the-first-batch/review/01-deluge/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "6",
+          "3",
+          "5"
+        ],
+        "josh_notes": "Josh paired frame 2 with kitchen flat graphic 3 frame 9, then with kitchen 4 frame 5: the boombox is good, he likes the almost halftone distressed pattern in the speakers (Dec 17 2026)",
+        "note": "Josh moved it to the Cover Art page with new id 471:2757 (was 469:1911 on Track Covers)"
+      },
+      "flat_graphic_experiment_2": {
+        "date": "2026-12-17",
+        "ask": "Josh: the boombox has more detail than the kitchen, try slightly less detail so they meet in the middle (Dec 17 2026)",
+        "source": "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "directions": [
+          "A one step less (1 to 3)",
+          "B two steps less (4 to 6)",
+          "C match the kitchen as a detail ref (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/01-deluge/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/01-deluge/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "471:2792",
+        "review": "the-first-batch/review/01-deluge/figma-flat-graphic-2-board.png",
+        "pairs_with": "kitchen flat graphic style 4, board 472:14",
+        "claude_picks": [
+          "4",
+          "2",
+          "5"
+        ],
+        "josh_notes": "",
+        "note": "Josh moved it to the Cover Art page with new id 471:2792 (was 472:1961 on Track Covers)"
+      }
     },
     {
       "n": "02",
@@ -317,7 +368,49 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Bright Heat With a Shadow in It"
+      "subhead_mood_line": "Bright Heat With a Shadow in It",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for the cover images in the new flat graphic style, matching the density and texture of Deluge flat graphic frame 2 and kitchen 4 frame 5 (Dec 17 2026). Walkman recolored Grape #8E74B7 (Josh asked for Bondi purple, read as Grape, the only purple, to confirm)",
+        "source": "the-first-batch/reference/02-spice/02-spice-cover-source-for-flat-graphic.png",
+        "style_refs": [
+          "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+          "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/source-flat-graphic-4-frame-5.png"
+        ],
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/02-spice/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/02-spice/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "475:1911",
+        "review": "the-first-batch/review/02-spice/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "1",
+          "5",
+          "8"
+        ],
+        "josh_notes": "Josh: the background needs to be purple too (Dec 17 2026)"
+      },
+      "flat_graphic_experiment_2": {
+        "date": "2026-12-17",
+        "ask": "Josh: the background needs to be purple too (Dec 17 2026). Monochrome Grape ground in tints, Walkman Grape, Tangerine headphones",
+        "source": "the-first-batch/reference/02-spice/02-spice-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/02-spice/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/02-spice/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "476:1911",
+        "review": "the-first-batch/review/02-spice/figma-flat-graphic-2-board.png",
+        "claude_picks": [
+          "3",
+          "1",
+          "5"
+        ],
+        "josh_notes": "Josh: niiiice (Dec 17 2026)"
+      }
     },
     {
       "n": "03",
@@ -615,7 +708,30 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Six Minutes of Turning It Over"
+      "subhead_mood_line": "Six Minutes of Turning It Over",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for the cover images in the new flat graphic style, matching the density and texture of Deluge flat graphic frame 2 and kitchen 4 frame 5 (Dec 17 2026). Bubblegum ground in tints and shades, Paper plinth",
+        "source": "the-first-batch/reference/03-bopkins/03-bopkins-cover-source-for-flat-graphic.png",
+        "style_refs": [
+          "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+          "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/source-flat-graphic-4-frame-5.png"
+        ],
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/03-bopkins/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/03-bopkins/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "475:1961",
+        "review": "the-first-batch/review/03-bopkins/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "4",
+          "1",
+          "6"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "04",
@@ -835,7 +951,104 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": "Jon",
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Soft Spoken, Then Not at All"
+      "subhead_mood_line": "Soft Spoken, Then Not at All",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: the digital pet in Cherry (Josh said Bondi red, read as Cherry) with less dough (Dec 17 2026)",
+        "source": "the-first-batch/assets/photos/04-suavecita/04-suavecita-source-i4-figma.jpg",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "478:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "4"
+        ],
+        "josh_notes": ""
+      },
+      "flat_graphic_calculator": {
+        "date": "2026-12-17",
+        "ask": "Josh: another red cover option, a 90s Texas Instruments style scientific calculator, as an alternative to the digital pet (Dec 17 2026). Drawn generic, no brand",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-calculator/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-calculator/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "478:2197",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-calculator-board.png",
+        "claude_picks": [
+          "5",
+          "9",
+          "3"
+        ],
+        "josh_notes": ""
+      },
+      "flat_graphic_flip_phone": {
+        "date": "2026-12-17",
+        "ask": "Josh: red could also be an old school 1990s silver flip phone done up in Bondi red (read as Cherry) (Dec 17 2026). Drawn generic, no brand",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-flip-phone/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "480:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-flip-phone-board.png",
+        "claude_picks": [
+          "2",
+          "1",
+          "9"
+        ],
+        "known_miss": "ground came out pale blush, not a full Cherry field",
+        "josh_notes": "the phone. #2. much more red in the background to match the set, better placed dough, keep the phone real, no hallucinations (Dec 17 2026)"
+      },
+      "flat_graphic_flip_phone_2": {
+        "date": "2026-12-17",
+        "ask": "Josh's flip phone 2 with a full Cherry ground, better dough, a real phone",
+        "source": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone-2/source-flip-phone-frame-2.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "frames_run": 18,
+        "cost_usd": 0.6,
+        "colors": {
+          "ground": "#C77171",
+          "floor": "#D48A8A",
+          "phone": "#9E4C4C",
+          "phone_shadow": "#7A3A3A"
+        },
+        "ground_dE_vs_cherry": {
+          "1": 2.8,
+          "2": 2.5,
+          "3": 8.8,
+          "4": 21.1,
+          "5": 16.4,
+          "6": 22.1,
+          "7": 3.1,
+          "8": 2.4,
+          "9": 12.8
+        },
+        "note": "a first pass turned the phone black and was dropped; the rerun named exact hexes",
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-flip-phone-2/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-flip-phone-2/contact-sheet-v2.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "481:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-flip-phone-2-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "1"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "05",
@@ -1032,7 +1245,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Sunday Light on a Sticky Floor"
+      "subhead_mood_line": "Sunday Light on a Sticky Floor",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Mint, pale Mint machines, Bondi screen",
+        "source": "the-first-batch/reference/05-traycee/05-traycee-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/05-traycee/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/05-traycee/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:1960",
+        "review": "the-first-batch/review/05-traycee/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "3",
+          "4",
+          "6"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "06",
@@ -1257,7 +1489,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Locked In and Leaning Forward"
+      "subhead_mood_line": "Locked In and Leaning Forward",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Blueberry, deep Blueberry TV, Bondi glow",
+        "source": "the-first-batch/reference/06-determinator/06-determinator-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/06-determinator/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/06-determinator/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2010",
+        "review": "the-first-batch/review/06-determinator/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "3",
+          "1"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "07",
@@ -1513,7 +1764,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Late, Low and Not Sorry"
+      "subhead_mood_line": "Late, Low and Not Sorry",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Tangerine, Cherry 6:30 LED",
+        "source": "the-first-batch/reference/07-boombap/07-boombap-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/07-boombap/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/07-boombap/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2060",
+        "review": "the-first-batch/review/07-boombap/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "4",
+          "8",
+          "3"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "08",
@@ -1760,7 +2030,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Small Hours, Wide Eyes"
+      "subhead_mood_line": "Small Hours, Wide Eyes",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). monochrome Lime, pale Lime console, Cherry buttons",
+        "source": "the-first-batch/reference/08-mancub/08-mancub-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/08-mancub/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/08-mancub/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2110",
+        "review": "the-first-batch/review/08-mancub/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "5",
+          "2",
+          "7"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "09",
@@ -2049,7 +2338,26 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Every Door Left Open on the Way Out"
+      "subhead_mood_line": "Every Door Left Open on the Way Out",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for each track cover in the new flat graphic style (Dec 17 2026). Talkboy yellow on a golden Butter ground (Josh: make the Talkboy yellow now that the Walkman is purple). First run with the boombox ref turned it into a boombox; rerun used Bopkins 4 as the style ref",
+        "source": "the-first-batch/reference/09-show-me-your-love/09-show-me-your-love-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "prompts": "the-first-batch/prompts/explore/09-show-me-your-love/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/09-show-me-your-love/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "477:2160",
+        "review": "the-first-batch/review/09-show-me-your-love/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "9"
+        ],
+        "josh_notes": ""
+      }
     }
   ],
   "figma_review_page": "128:77",
@@ -2081,8 +2389,8 @@
   },
   "album_cover_explore": {
     "catalog": "CBDB 00",
-    "status": "album cover final: photo and record label only, no type overlay (Josh, Nov 9 2026). Back cover built as the Album Back component 342:2163, instance 342:2277",
-    "next": "Josh drops master v1 and render A into Album Cover / Masters on Drive and exports the boards",
+    "status": "album cover final: R3-4 Slumped frame 440:521 on the Album Cover page. Cover, Post and Story exported to Drive Dec 9 2026",
+    "next": "Replace the Story 9:16 and Post 4:5 copies if Josh edits 440:521",
     "rounds": [
       {
         "round": 1,
@@ -2310,6 +2618,375 @@
           "before 3 with 5"
         ],
         "josh_notes": ""
+      },
+      {
+        "round": "kitchen island 1",
+        "date": "2026-12-17",
+        "concept": "Josh's 1995 kitchen reference with the surface closest to the camera as a kitchen island, every track cover device around the kitchen with dough coming out of it like its cover. Overrides the brief's no dough piles rule for this round (Josh, Dec 17 2026)",
+        "reference": "the-first-batch/reference/00-album/kitchen-island-ref-josh.webp",
+        "covers_grid": "the-first-batch/reference/00-album/kitchen-island-covers-grid.jpg (finals 01 to 09 in album order, Suavecita from its source)",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A edit of Josh's reference (1 to 3)",
+          "B A plus the 3 by 3 cover grid as a second ref (4 to 6)",
+          "C text only, slightly wider room (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "455:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r1-board.png",
+        "claude_picks": [
+          "5",
+          "8",
+          "3"
+        ],
+        "josh_notes": "Josh asked for nine frames with just some of the devices, the ones that make sense for the scene (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 2",
+        "date": "2026-12-17",
+        "concept": "Josh: build 9 that have just SOME of the devices from the track covers that make sense for the scene (Dec 17 2026). Each frame two to four devices telling one story",
+        "refs": [
+          "the-first-batch/reference/00-album/kitchen-island-ref-josh.webp",
+          "the-first-batch/reference/00-album/kitchen-island-covers-grid.jpg"
+        ],
+        "method": "round 1 direction B (reference edit plus the cover grid), one frame per subset",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "frames_numbered": [
+          "1 the reference three: boombox, TV VCR, Walkman",
+          "2 radio morning: boombox, clock radio, Walkman",
+          "3 after school: TV VCR, pet, console",
+          "4 parents' kitchen: boombox, TV VCR, clock radio",
+          "5 kids' pockets: Walkman, pet, console, Talkboy",
+          "6 round 1 frame 5 thinned: boombox, TV VCR, pet, console",
+          "7 only tapes: boombox, Walkman, Talkboy",
+          "8 one quiet pour: boombox, Walkman",
+          "9 four corners: TV VCR, clock radio, pet, Talkboy"
+        ],
+        "left_out": "turntable and tower PC in every frame, they do not belong in a 1995 kitchen",
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-2/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "457:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r2-board.png",
+        "claude_picks": [
+          "3",
+          "7",
+          "8"
+        ],
+        "josh_notes": "4, but remove the clock on the kitchen island (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 3",
+        "date": "2026-12-17",
+        "concept": "Island round 2 frame 4 (parents' kitchen: boombox, TV VCR, clock radio) with the clock radio and its dough removed from the island. The clock radio on the sill stays (Josh, Dec 17 2026)",
+        "source": "work/00-album/kitchen-island-r2/04-parents-kitchen/01.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 3,
+        "cost_usd": 0.2,
+        "drift_from_source_mean_abs": {
+          "1": 5.8,
+          "2": 2.6,
+          "3": 2.8
+        },
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-3/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-3/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "459:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r3-board.png",
+        "claude_picks": [
+          "2",
+          "3"
+        ],
+        "josh_notes": "Josh took 2 as the base for round 4 (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 4",
+        "date": "2026-12-17",
+        "concept": "Josh: a cheap board of island round 3 frame 2 without the crayon drawings on the fridge, with varying scenes of messy baking materials on the island (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-3/frame-2.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A mid bake (1 to 3)",
+          "B flour storm (4 to 6)",
+          "C quiet aftermath (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-4/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-4/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "460:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r4-board.png",
+        "claude_picks": [
+          "6",
+          "4",
+          "3"
+        ],
+        "josh_notes": "2 (Dec 17 2026). Source the-first-batch/explore/00-album/kitchen-island-round-4/frame-2.png"
+      },
+      {
+        "round": "kitchen island 5",
+        "date": "2026-12-17",
+        "concept": "Josh picked island round 4 frame 2, mid bake (Dec 17 2026). Cleanup edit: blank butter wrapper (it read BUTTER) and no badge on the hand mixer",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-4/frame-2.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 3,
+        "cost_usd": 0.2,
+        "drift_from_source_mean_abs": {
+          "1": 3.1,
+          "2": 3.2,
+          "3": 3.7
+        },
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-5/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-5/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "462:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r5-board.png",
+        "claude_picks": [
+          "2"
+        ],
+        "josh_notes": "Josh moved on to art styles of frame 2 (Dec 17 2026). No 4K approved"
+      },
+      {
+        "round": "kitchen island art styles 1",
+        "date": "2026-12-17",
+        "concept": "Josh: the island scene in various art styles, one like the Rugrats TV show kitchen style, using the album brand colors (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "frames_numbered": [
+          "1 to 3 90s Saturday morning cartoon (the show's traits described, not named)",
+          "4 claymation",
+          "5 risograph",
+          "6 70s cookbook gouache",
+          "7 mid century flat vector",
+          "8 16 bit pixel art",
+          "9 paper cut collage"
+        ],
+        "palette": "track colors at 500, Dough #E9D3A8, Paper #F5EEDC, Ink #2A2522",
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-styles-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-styles-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "463:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-styles-1-board.png",
+        "claude_picks": [
+          "5",
+          "2",
+          "7"
+        ],
+        "josh_notes": ""
+      },
+      {
+        "round": "kitchen island cartoon style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's cartoon kitchen reference as a style ref (style only), brand colors only (Josh, Dec 17 2026). The reference colors direction was dropped after Josh asked for brand colors only",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-cartoon-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "frames_run": 12,
+        "cost_usd": 0.8,
+        "directions": [
+          "A album palette (1 to 3)",
+          "B album palette pushed wobblier (4 to 6)",
+          "C album palette, fisheye ask (7 to 9)",
+          "dropped: reference colors"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-cartoon-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-cartoon-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "466:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-cartoon-1-board.png",
+        "claude_picks": [
+          "4",
+          "1",
+          "7"
+        ],
+        "josh_notes": ""
+      },
+      {
+        "round": "kitchen island flat graphic style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's flat mid century illustration as a style ref, only the brand colors and all of them (Josh, Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A same view (1 to 3)",
+          "B poster crop ask (4 to 6)",
+          "C flattened planes ask (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "466:64",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-1-board.png",
+        "claude_picks": [
+          "6",
+          "4",
+          "1"
+        ],
+        "josh_notes": ""
+      },
+      {
+        "round": "kitchen island grain gradient style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's two grain and gradient editorial illustrations as style refs, only the brand colors and all of them (Josh, Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
+        "style_refs": [
+          "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-a.png",
+          "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-b.png"
+        ],
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A afternoon, same view (1 to 3)",
+          "B dusk glow (4 to 6)",
+          "C big shapes (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-grain-gradient-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-grain-gradient-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "467:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-grain-gradient-1-board.png",
+        "claude_picks": [
+          "5",
+          "3",
+          "9"
+        ],
+        "josh_notes": "Josh: the flat graphic style is pretty rad, another board more minimalist (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island flat graphic style 2",
+        "date": "2026-12-17",
+        "concept": "Josh: the flat graphic style again, a bit more minimalist so elements are easier to recognize, less detail, core foundational shapes (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A same layout simplified (1 to 3)",
+          "B fewer objects (4 to 6)",
+          "C pure shapes (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "468:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-2-board.png",
+        "claude_picks": [
+          "5",
+          "4",
+          "7"
+        ],
+        "josh_notes": "Josh spun off frame 8 for bigger island messes (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island flat graphic style 3",
+        "date": "2026-12-17",
+        "concept": "Josh: spin off flat graphic style 2 frame 8, a wide variety of larger messes on the kitchen island counter, same style (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-2/frame-8.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A flour and dough avalanche (1 to 3)",
+          "B spills and drips (4 to 6)",
+          "C everything everywhere (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-3/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-3/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "470:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-3-board.png",
+        "claude_picks": [
+          "2",
+          "4",
+          "8"
+        ],
+        "josh_notes": "Josh paired 9 with Deluge flat graphic 2 and asked both to meet in the middle on detail (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island flat graphic style 4",
+        "date": "2026-12-17",
+        "concept": "Josh: kitchen flat graphic 3 frame 9 and Deluge flat graphic frame 2 as a set. The boombox has more detail, so the kitchen tries slightly more detail to meet it in the middle (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-4/source-flat-graphic-3-frame-9.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "directions": [
+          "A one step more (1 to 3)",
+          "B two steps more (4 to 6)",
+          "C match the boombox as a detail ref (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-4/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-4/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "472:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-4-board.png",
+        "pairs_with": "Deluge flat graphic experiment 2, board 472:1961",
+        "claude_picks": [
+          "5",
+          "2",
+          "6"
+        ],
+        "josh_notes": "Josh: kitchen 5 and the original Deluge frame 2 are getting close as a set, the boombox is good (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island flat graphic style 5",
+        "date": "2026-12-17",
+        "concept": "Josh: the kitchen with small spots of dense print distress patterns (one frame the boombox halftone, the rest other patterns), each frame a different shuffle of all nine album colors in equal balance, and slight shade cells in the dough like the boombox (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/source-flat-graphic-4-frame-5.png",
+        "ref": "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "patterns": [
+          "1 boombox halftone",
+          "2 stamp stipple",
+          "3 engraving line screen",
+          "4 risograph grain",
+          "5 Ben-Day dots",
+          "6 dry brush",
+          "7 crosshatch",
+          "8 sponge speckle",
+          "9 concentric lines"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-5/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "474:1911",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-5-board.png",
+        "claude_picks": [
+          "2",
+          "4",
+          "7"
+        ],
+        "josh_notes": "Josh moved on to the flat graphic track covers (Spice, Bopkins) with the same density (Dec 17 2026)"
       }
     ],
     "pick": {
@@ -2413,12 +3090,238 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "rounds 1 to 3 missed. Josh's freewrite (Nov 11 2026) reframes it as nostalgia vs truth in a 1995 home with a leftover 70s kitchen. Brief written for a new session to speculate concepts"
+    "kitchen_status": "Flat graphic style 5 (Dec 17 2026), print patterns and color shuffles, board 474:1911. Pairs with Deluge flat graphic frame 2. Still early experimenting, nothing locked",
+    "release_set": {
+      "figma_page": "409:15501",
+      "section": "444:63",
+      "cover": "440:521",
+      "post": "444:64",
+      "story": "444:131",
+      "note": "Josh's R3-4 Slumped cover frame 440:521 (render hash c8158ba82e79ba94435459005827474aecc6ebf9, Pinwheel rim label) moved into section 444:63 on the Album Cover page Dec 9 2026 without changing it. Post 4:5 is an Album Post 4:5 instance with a scaled copy of the cover in the Sleeve Photo slot, so edits to 440:521 do not flow to it. Story 9:16 is a 540 x 960 paper frame holding a 0.75 copy of the post, centered in the story safe zone. The old album section 118:9 now sits on Archive",
+      "drive": {
+        "cover": "1cgcc_kfmuNti9rvdd5E8-OBwmQaWSdNZ",
+        "post": "13rYuj6BRnyIuBUrJpSdRiKTw51cS3JLJ",
+        "story": "11nG8yIJe7VFHvgCd0Id-I4Lts5QtqOtX"
+      }
+    },
+    "kitchen_island_flat_graphic_6": {
+      "date": "Dec 17 2026",
+      "board": "483:2117",
+      "model": "gemini-3.1-flash-lite-image",
+      "frames": 9,
+      "cost_usd": 0.3,
+      "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-6/",
+      "directions": [
+        "A Lime counter",
+        "B Butter counter",
+        "C Grape counter"
+      ],
+      "my_picks": [
+        3,
+        9
+      ],
+      "runner_up": 2,
+      "misses": "bowls went dough beige on 1,4,5,6,8; range grey on 1,5; wall Butter on 7; cookies only partly messy",
+      "status": "waiting on Josh's pick, nothing locked"
+    },
+    "kitchen_island_flat_graphic_7": {
+      "date": "Dec 17 2026",
+      "board": "484:1960",
+      "model": "gemini-3.1-flash-lite-image",
+      "frames": 9,
+      "cost_usd": 0.3,
+      "source": "work/00-album/kitchen-island-flat-graphic-6/c-counter-grape/01.png (round 6 frame 7, Josh: loving this one); copy at the-first-batch/reference/00-album/kitchen-flat-graphic-6-frame-7-josh-pick.webp",
+      "ask": "Josh: no red anywhere, need all nine colors in equal balance",
+      "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-7/",
+      "balance_tool": "pipeline/palette_balance.py, source spread 41.7 with Cherry 0.6 pct",
+      "balance_report": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-7/palette-balance.jsonl",
+      "my_pick": 2,
+      "runner_up": 5,
+      "status": "waiting on Josh's pick, nothing locked"
+    },
+    "kitchen_island_flat_graphic_9": {
+      "date": "Dec 17 2026",
+      "board": "490:1960",
+      "source": "work/00-album/kitchen-island-flat-graphic-8/flash/03.png (frame 18)",
+      "model": "gemini-3.1-flash-image-preview",
+      "frames": 3,
+      "cost_usd": 0.2,
+      "prompt": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-9/drips.md",
+      "my_pick": 2,
+      "status": "waiting on Josh: keep 18 or take edit 2"
+    }
   },
   "album_runtime": "43:02",
   "mastered_audio_folder": "17rqigfYrTnIf0SJz0oqu1odB_fKWpkKW",
   "spec_sheet_metadata": "Figma 330:2057, Track metadata section on the spec sheet 118:160",
   "release_metadata_sheet": "https://docs.google.com/spreadsheets/d/1kpnBcBHrMWddA_0_E6mdZLtekzb4KOFhCd7dQjkwMXo",
   "release_date": "TBD, before end of 2026",
-  "release_metadata_sheet_note": "Josh removed the Subhead column from the release metadata sheet Nov 9 2026. Subheads live only in Figma (track/subhead) and tracks.json. Keep them out of the sheet"
+  "release_metadata_sheet_note": "Josh removed the Subhead column from the release metadata sheet Nov 9 2026. Subheads live only in Figma (track/subhead) and tracks.json. Keep them out of the sheet",
+  "release_package": {
+    "date": "2026-12-09",
+    "note": "Launch exports from Figma, all JPG q95 sRGB. Cover 1:1 3000 square, Post 4:5 1440 x 1800, Canvas or Story 9:16 1080 x 1920. Names like 'CBDB 01 Deluge · Cover 1_1.jpg'. CBDB 04 Suavecita files carry '· placeholder' (type on color, no photo). The Nov 9 2026 PNG exports still sit in 1x1 and 4x5 Assets in Release-Ready: the Drive connector cannot trash files it did not make, Josh deletes them by hand",
+    "release_ready_folder": "1bjF_kV1oQbdUEl4g5F5Ik9_32ptTex_z",
+    "release_ready": {
+      "track_art": "1g-RHVswNtj1Jp1VKjKmd3OZwDprvnKfB",
+      "1x1": "1LEAmdAp1eYpxqAxPhlMnuLP7ME7w_aoQ",
+      "4x5": "1YRQcCBG082X619HFFAwpbjIN4N97ziMv",
+      "9x16": "1jmIEqIHUgLDaOBgGsHMuEdOW8HXqoKjz",
+      "photos": "1ZHkRbllldnsja0GnEm_pQdRZnqgRDuO8",
+      "album_art": "1O_Ti6onaJIo_XLUqlt85D-oA8oCl_Q87",
+      "brand": "1yvWCBpvQsx_D5sLc8Y9RStYzP9LXI9nN"
+    },
+    "band_shared_album_folder": "1Yp3vkOXf9b-SJVgxiQUFXs3ZxWYH6Xsy",
+    "band_copy": {
+      "root": "1JEdEa7Wje89phASJEQRPx6IcALMz0MMg",
+      "readme_doc": "1mRemHZTtBgbQQMpVyH_pE1PxPKCsNJZVLGPkVAeFaxI",
+      "1x1": "1p_FqPX_CVoHfo_kQYq_uwtF0QOTSJSoG",
+      "4x5": "1z3Tz1MwRXL9QCVCQtzkQ783XEd0iZg7j",
+      "9x16": "1w7_jgTeGLsrt2itAl8BhsnnA6Y2ym0j4",
+      "photos": "1eXIofVCpUFmHA9jFrQvF_LJUWzvf4Y4f",
+      "album_art": "1LHHbWrnS-1x8GLuB5Hi3mFOndgJErNEE",
+      "brand": "1yjzpYyzwoSIDjQ2of3GaFz4v9WG4L4bv"
+    },
+    "band_copy_note": "Band copy skips the superseded Nov 9 2026 PNGs and puts the older album photo masters under 03 Album Art / Earlier album photo (not the release cover)"
+  },
+  "explore_model": {
+    "model": "gemini-3.1-flash-lite-image",
+    "since": "2026-12-17",
+    "why": "Josh asked for cheaper low res frames. Lite is $0.0336 per 1K frame against $0.067 for Flash, half the cost. Flash at 512 is $0.045. Pricing checked on ai.google.dev Dec 17 2026"
+  },
+  "flat_graphic_set": {
+    "date": "2026-12-17",
+    "josh": "these are sick! ... I love the texture on the tv vcr combo. The clear lid on the vinyl player. the texture in the boom box speakers. the texture around the screen on the portable gaming system (Dec 17 2026)",
+    "current_picks": "the-first-batch/reference/flat-graphic-set/pick-NN-track.png (Josh's eight picks, Dec 17 2026)",
+    "style_bible": "the-first-batch/reference/flat-graphic-set/style-bible.png (TV, boombox, TV dough crop, Josh's close-ups of the console bezel halftone, turntable lid speckle, Traycee screen and speaker halftone)",
+    "dough_language": "Josh, Dec 17 2026: the boombox dough. Flat Dough #E9D3A8 with long sharp tapered swoops of a slightly deeper warm tan that follow the folds and the flow, pointed at both ends, three to six per mass, short crescents where it folds over an edge, a hard flat Ink shadow beneath. Never round dark spots or circular cells. Reference: reference/flat-graphic-set/dough-swoops-boombox-closeup.png",
+    "texture_language": "a gradient halftone dot screen that fades out, a fine speckle fade on one edge, two or three spots per cover",
+    "cohesion_board": "478:2010",
+    "cohesion_review": "the-first-batch/review/00-set/figma-flat-graphic-cohesion-board.png",
+    "cohesion_contact_sheet": "the-first-batch/explore/00-set/flat-graphic-cohesion/contact-sheet.jpg",
+    "cohesion_prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-cohesion/cohesion.md",
+    "cohesion_cost_usd": 0.8,
+    "claude_picks": {
+      "01-deluge": "2",
+      "02-spice": "4",
+      "03-bopkins": "8",
+      "05-traycee": "12",
+      "06-determinator": "13",
+      "07-boombap": "16",
+      "08-mancub": "19",
+      "09-show-me-your-love": "23"
+    },
+    "josh_notes": "",
+    "dough_swoops_board": "482:1960",
+    "dough_swoops_review": "the-first-batch/review/00-set/figma-flat-graphic-dough-swoops-board.png",
+    "dough_swoops_contact_sheet": "the-first-batch/explore/00-set/flat-graphic-dough-swoops/contact-sheet.jpg",
+    "dough_swoops_prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-dough-swoops/dough-swoops.md",
+    "dough_swoops_cost_usd": 0.8,
+    "dough_swoops_claude_picks": {
+      "02-spice": "3",
+      "03-bopkins": "4",
+      "04-suavecita": "9",
+      "05-traycee": "12",
+      "06-determinator": "14",
+      "07-boombap": "17",
+      "08-mancub": "20",
+      "09-show-me-your-love": "22"
+    },
+    "brand_hex_swoops_2": {
+      "date": "Dec 17 2026",
+      "board": "483:1960",
+      "model": "gemini-3.1-flash-lite-image",
+      "frames": 24,
+      "cost_usd": 0.81,
+      "ground_match": "pipeline/ground_match.py shifts each backdrop and floor to the exact brand hex in Lab; backdrop delta E now 0.5 or less on every frame (before: up to 14.4 on Show Me Your Love). SMYL ran with --tol 9 --floor-shift 0.35",
+      "prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-swoops-2/swoops.md",
+      "my_picks": {
+        "02-spice": 2,
+        "03-bopkins": 5,
+        "04-suavecita": 7,
+        "05-traycee": 11,
+        "06-determinator": 14,
+        "07-boombap": 17,
+        "08-mancub": 21,
+        "09-show-me-your-love": 24
+      },
+      "status": "waiting on Josh's picks, nothing locked"
+    },
+    "josh_set_dec17": {
+      "date": "Dec 17 2026",
+      "josh": "Heres what I like!",
+      "josh_layout": "the-first-batch/reference/flat-graphic-set/josh-set-picks-dec17.webp",
+      "board": "486:1960",
+      "files": "the-first-batch/reference/flat-graphic-set/set-dec17/ (each ground shifted to its brand hex with pipeline/ground_match.py)",
+      "picks": {
+        "01-deluge": "favorite",
+        "02-spice": "swoops 2 edit 2",
+        "03-bopkins": "favorite",
+        "04-suavecita": "swoops 2 edit 8 (flip phone)",
+        "05-traycee": "favorite",
+        "06-determinator": "favorite",
+        "07-boombap": "favorite",
+        "08-mancub": "favorite",
+        "09-show-me-your-love": "dough pours frame 1 (Lite), Josh Dec 17 2026; file in set-dec17 replaced",
+        "00-album": "kitchen round 8 frame 18 (Josh: closest), file in set-dec17 replaced"
+      },
+      "josh_tile_ground_dE": {
+        "02-spice": 1.5,
+        "03-bopkins": 3.0,
+        "05-traycee": 2.8,
+        "08-mancub": 3.3,
+        "01-deluge": 1.7,
+        "07-boombap": 0.8,
+        "06-determinator": 1.4,
+        "09-show-me-your-love": 9.7,
+        "04-suavecita": 0.6
+      },
+      "status": "Josh's set, still explore, nothing locked into assets/photos"
+    },
+    "dough_pours": {
+      "date": "Dec 17 2026",
+      "board": "488:1960",
+      "ask": "Josh: none of the new Show Me Your Love frames look good, the TV needs better dough too, and that dough texture in the kitchen shot too",
+      "ref": "the-first-batch/reference/flat-graphic-set/dough-pours-sheet.png (boombox, Spice, flip phone pours)",
+      "sources": "the-first-batch/reference/flat-graphic-set/set-dec17/",
+      "prompts": [
+        "the-first-batch/prompts/explore/09-show-me-your-love/flat-graphic-pour/pour.md",
+        "the-first-batch/prompts/explore/06-determinator/flat-graphic-pour/pour.md",
+        "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-8/pour.md"
+      ],
+      "frames": "18, per row 3 Lite then 3 Flash",
+      "cost_usd": 0.91,
+      "my_picks": {
+        "09-show-me-your-love": 6,
+        "06-determinator": 10,
+        "00-album": 18
+      },
+      "runner_up": {
+        "09-show-me-your-love": 3,
+        "06-determinator": 11,
+        "00-album": 16
+      },
+      "status": "Show Me Your Love picked (1), TV redone on board 489:1960, kitchen waiting",
+      "josh": {
+        "09-show-me-your-love": 1,
+        "06-determinator": "none: the dough looks like it comes out of the screen, not the VHS slot",
+        "00-album": "18 is closest"
+      }
+    },
+    "determinator_vhs_slot": {
+      "date": "Dec 17 2026",
+      "board": "489:1960",
+      "model": "gemini-3.1-flash-image-preview",
+      "frames": 6,
+      "cost_usd": 0.4,
+      "refs": [
+        "set-dec17/06-determinator.png",
+        "reference/06-determinator/06-determinator-cover-source-for-flat-graphic.png (front panel layout)",
+        "dough-pours-sheet.png"
+      ],
+      "prompts": "the-first-batch/prompts/explore/06-determinator/flat-graphic-vhs-slot/",
+      "my_pick": 6,
+      "runner_up": 2,
+      "status": "waiting on Josh"
+    }
+  }
 }

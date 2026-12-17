@@ -1,0 +1,8 @@
+Redraw the photograph in the first image as a flat graphic illustration in the exact style of the second and third images, which are a matched set: mid century flat shapes with no outlines, simple geometry, hard flat shadows, a fine printed paper grain, a few small spots of dense print texture, raw dough drawn as flat Dough #E9D3A8 shapes with two or three slightly darker soft shade cells inside each shape. Match their density: big calm color fields, just enough detail to read each part, texture only in a few spots. Use the second and third images for style, density and dough shading only. Do not copy their objects, colors or layout.
+
+Keep the first image's composition exactly: the classic grey handheld game console standing upright and tilted slightly, sunk into a lopsided soft mound of raw dough, its square screen, the cross pad, two round buttons, two small pill buttons, the speaker slots in the corner. Plain seamless backdrop.
+
+Color: a monochrome scene built from Lime #82A967, like the monochrome blue of the boombox in the second image. The backdrop is Lime with the floor a slightly lighter Lime tint. The console body is Paper #F5EEDC tinted pale Lime, shaded with a deeper Lime. The screen bezel is a deep Lime shade, the screen a pale Lime. The cross pad Ink #2A2522, the two round buttons Cherry #C77171. The device and the backdrop sit far apart in value so the device never blends into the ground. The floor is a Lime tint, never white. The dough is the warm color. No colors outside the album palette.
+Texture: a dense halftone dot screen in the speaker slots and the screen, like the boombox speakers in the second image.
+
+No people, no hands, no logos, no brand names, no readable text, no numbers on any dial or label. Square frame.

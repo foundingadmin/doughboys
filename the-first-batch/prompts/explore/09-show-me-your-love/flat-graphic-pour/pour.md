@@ -1,0 +1,7 @@
+Keep this exact illustration from the first image: the same cream Talkboy cassette recorder with its black mic handle, the same buttons, the same open tape door, the same camera angle, the same Butter #ECCE7B wall and pale Butter floor, the same grain. Change only the dough.
+
+Redraw the dough as one heavy pour: it wells up out of the cassette well behind the open door, folds over the top edge of the door in one thick lip, and slides down the left side of the recorder into a wide soft pool on the floor at the front left, like the boombox pour. The front face of the open door stays visible and clean. The round speaker grille stays visible. No lumps sitting inside the door, no dough on the buttons or the mic.
+
+Shade every bit of dough exactly like the second image, three close-ups of the dough in this set: flat Dough #E9D3A8 with long sharp tapered swoops of a slightly deeper warm tan and a few deeper caramel slivers, following the folds and the direction it flows, pointed at both ends like screen print brush strokes, a few short crescents where it folds over an edge, fine grain, a hard flat Ink #2A2522 shadow where it meets a surface. Thick, soft, heavy, glossy-free dough that sags and pools. No round spots, no circles, no blob cells, no outlines. The dough stays Dough colored. Copy only the dough from the second image, never its devices, speakers or keypads.
+
+No other changes. No people, no hands, no logos, no readable text. Square frame.

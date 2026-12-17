@@ -1,0 +1,3 @@
+Keep this exact illustration: the same boombox, the same composition, the same flat graphic style with no outlines, the same colors, the same dough pouring out of both tape doors into the puddle. Change only the level of detail. Simplify it one small step: the speaker grilles become flat solid circles with no dot pattern, the five small knobs become plain dots, the tuning window keeps only its needle. Everything else stays.
+
+Keep every color exactly as it is in the first image. No new colors. No people, no hands, no logos, no brand names, no readable text, no numbers. Square frame.
