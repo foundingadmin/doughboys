@@ -184,3 +184,5 @@ Josh sent three style references and asked for the scene in each, "use only our 
 Rule from Josh, Dec 17 2026: in style rounds use only the album colors (nine track colors, Dough, Paper, Ink) and use all nine.
 
 Flat graphic style 2 (Dec 17 2026). Josh: "the flat graphic style is pretty rad", more minimalist, less detail, core foundational shapes. [Board 468:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=468-14): same layout simplified, fewer objects, pure shapes. Claude picks 5 (Bubblegum walls, Butter island, only the key objects), then 4 and 7.
+
+Flat graphic style 3 (Dec 17 2026). Josh spun off style 2 frame 8 (locked as `assets/photos/00-album/00-album-kitchen-island-flat-graphic-2-8.png`) for a wide variety of larger messes on the island. [Board 470:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=470-14): flour and dough avalanche, spills and drips, everything everywhere. The room held exactly on all nine. Claude picks 2, then 4 and 8.
