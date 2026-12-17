@@ -1,0 +1,7 @@
+Redraw the first image as the same scene pulled back a little: the same flat graphic style, the same small black TV VCR combo, the same glowing Bondi blue screen with its halftone, the same Blueberry #6C8DCE wall and lighter Blueberry floor, the same grain, the TV a little smaller in the frame with more floor in front. The second image is the real photo of this TV VCR: copy its front panel layout exactly, the black bezel under the screen, the wide VHS slot with its flap, the play buttons and red power light below the slot on the right.
+
+The dough comes ONLY out of the VHS slot, never out of the screen. A clear band of black bezel stays visible between the bottom of the screen and the slot, the screen and its frame stay completely clean. The dough is pushed out of the slot like a thick tongue, folds down over the front of the TV below the slot, and slumps into a heavy pool on the floor spreading forward and left.
+
+Shade the dough like the third image, the dough close-ups from this set: flat Dough #E9D3A8 with long sharp tapered swoops of a slightly deeper warm tan following the folds, pointed at both ends, a few short crescents where it folds over an edge, fine grain, a hard flat Ink #2A2522 shadow where it meets the TV or the floor. No round spots, no outlines. Copy only the dough from the third image, never its devices.
+
+No people, no hands, no logos, no readable text. Square frame.

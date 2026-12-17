@@ -3250,7 +3250,7 @@
         "06-determinator": "favorite",
         "07-boombap": "favorite",
         "08-mancub": "favorite",
-        "09-show-me-your-love": "favorite (still round dough spots; swoops 2 edit 24 is the alternative)",
+        "09-show-me-your-love": "dough pours frame 1 (Lite), Josh Dec 17 2026; file in set-dec17 replaced",
         "00-album": "kitchen round 7 frame 2"
       },
       "josh_tile_ground_dE": {
@@ -3289,7 +3289,28 @@
         "06-determinator": 11,
         "00-album": 16
       },
-      "status": "waiting on Josh, nothing locked"
+      "status": "Show Me Your Love picked (1), TV redone on board 489:1960, kitchen waiting",
+      "josh": {
+        "09-show-me-your-love": 1,
+        "06-determinator": "none: the dough looks like it comes out of the screen, not the VHS slot",
+        "00-album": "no call yet"
+      }
+    },
+    "determinator_vhs_slot": {
+      "date": "Dec 17 2026",
+      "board": "489:1960",
+      "model": "gemini-3.1-flash-image-preview",
+      "frames": 6,
+      "cost_usd": 0.4,
+      "refs": [
+        "set-dec17/06-determinator.png",
+        "reference/06-determinator/06-determinator-cover-source-for-flat-graphic.png (front panel layout)",
+        "dough-pours-sheet.png"
+      ],
+      "prompts": "the-first-batch/prompts/explore/06-determinator/flat-graphic-vhs-slot/",
+      "my_pick": 6,
+      "runner_up": 2,
+      "status": "waiting on Josh"
     }
   }
 }
