@@ -164,3 +164,7 @@ Josh picked round 2 frame 4, parents' kitchen: "4, but remove the clock on the k
 ## Island round 4 · Dec 17 2026
 
 Josh locked round 3 frame 2 (`assets/photos/00-album/00-album-kitchen-island-base-r3-2.png`) and asked for a cheap board of it without the crayon drawings on the fridge, with varying scenes of messy baking materials on the island. Nine Flash edits on [board 460:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=460-14) in three mess levels: A mid bake, B flour storm, C quiet aftermath. Drawings gone on all nine, magnets kept. Claude picks 6 (flour storm, cookie tray centered, bowls in teal, grape and butter yellow), then 4 and 3. This lifts the brief's "cookies as a single tray, not clutter" rule for the island rounds (Josh, Dec 17 2026).
+
+## Island round 5 · Dec 17 2026
+
+Josh picked round 4 frame 2, the mid bake close on the island (locked as `assets/photos/00-album/00-album-kitchen-island-source-r4-2.png`). Three Flash edits on [board 462:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=462-14) blank the butter wrapper and the hand mixer badge. All three cleared the text. Claude picks 2: 1 turned the TV to static, 3 bleached the butter white. Next is a 4K, only after Josh's written yes.

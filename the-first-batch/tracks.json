@@ -2424,6 +2424,30 @@
           "4",
           "3"
         ],
+        "josh_notes": "2 (Dec 17 2026). Locked as the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r4-2.png"
+      },
+      {
+        "round": "kitchen island 5",
+        "date": "2026-12-17",
+        "concept": "Josh picked island round 4 frame 2, mid bake (Dec 17 2026). Cleanup edit: blank butter wrapper (it read BUTTER) and no badge on the hand mixer",
+        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r4-2.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 3,
+        "cost_usd": 0.2,
+        "drift_from_source_mean_abs": {
+          "1": 3.1,
+          "2": 3.2,
+          "3": 3.7
+        },
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-5/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-5/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "462:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r5-board.png",
+        "claude_picks": [
+          "2"
+        ],
         "josh_notes": ""
       }
     ],
@@ -2528,7 +2552,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Island round 4 (Dec 17 2026): round 3 frame 2 with the fridge drawings off and nine baking mess variations on board 460:14. Waiting on Josh's pick",
+    "kitchen_status": "Island round 5 (Dec 17 2026): Josh's round 4 pick 2 (mid bake) with the BUTTER word and mixer badge cleaned, three edits on board 462:14. Waiting on Josh's pick and a written yes before any 4K",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",
