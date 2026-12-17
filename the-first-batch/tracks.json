@@ -134,6 +134,31 @@
           "3",
           "5"
         ],
+        "josh_notes": "Josh paired frame 2 with kitchen flat graphic 3 frame 9 (Dec 17 2026)"
+      },
+      "flat_graphic_experiment_2": {
+        "date": "2026-12-17",
+        "ask": "Josh: the boombox has more detail than the kitchen, try slightly less detail so they meet in the middle (Dec 17 2026)",
+        "source": "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "directions": [
+          "A one step less (1 to 3)",
+          "B two steps less (4 to 6)",
+          "C match the kitchen as a detail ref (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/01-deluge/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/01-deluge/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "114:4",
+        "figma_board": "472:1961",
+        "review": "the-first-batch/review/01-deluge/figma-flat-graphic-2-board.png",
+        "pairs_with": "kitchen flat graphic style 4, board 472:14",
+        "claude_picks": [
+          "4",
+          "2",
+          "5"
+        ],
         "josh_notes": ""
       }
     },
@@ -2428,7 +2453,7 @@
         "round": "kitchen island 4",
         "date": "2026-12-17",
         "concept": "Josh: a cheap board of island round 3 frame 2 without the crayon drawings on the fridge, with varying scenes of messy baking materials on the island (Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-base-r3-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-3/frame-2.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
         "frames": 9,
@@ -2448,13 +2473,13 @@
           "4",
           "3"
         ],
-        "josh_notes": "2 (Dec 17 2026). Locked as the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r4-2.png"
+        "josh_notes": "2 (Dec 17 2026). Source the-first-batch/explore/00-album/kitchen-island-round-4/frame-2.png"
       },
       {
         "round": "kitchen island 5",
         "date": "2026-12-17",
         "concept": "Josh picked island round 4 frame 2, mid bake (Dec 17 2026). Cleanup edit: blank butter wrapper (it read BUTTER) and no badge on the hand mixer",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r4-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-4/frame-2.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
         "frames": 3,
@@ -2478,7 +2503,7 @@
         "round": "kitchen island art styles 1",
         "date": "2026-12-17",
         "concept": "Josh: the island scene in various art styles, one like the Rugrats TV show kitchen style, using the album brand colors (Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
         "frames": 9,
@@ -2509,7 +2534,7 @@
         "round": "kitchen island cartoon style 1",
         "date": "2026-12-17",
         "concept": "Josh's cartoon kitchen reference as a style ref (style only), brand colors only (Josh, Dec 17 2026). The reference colors direction was dropped after Josh asked for brand colors only",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
         "style_ref": "the-first-batch/reference/00-album/kitchen-cartoon-style-ref-josh.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
@@ -2538,7 +2563,7 @@
         "round": "kitchen island flat graphic style 1",
         "date": "2026-12-17",
         "concept": "Josh's flat mid century illustration as a style ref, only the brand colors and all of them (Josh, Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
         "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
@@ -2565,7 +2590,7 @@
         "round": "kitchen island grain gradient style 1",
         "date": "2026-12-17",
         "concept": "Josh's two grain and gradient editorial illustrations as style refs, only the brand colors and all of them (Josh, Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
         "style_refs": [
           "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-a.png",
           "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-b.png"
@@ -2595,7 +2620,7 @@
         "round": "kitchen island flat graphic style 2",
         "date": "2026-12-17",
         "concept": "Josh: the flat graphic style again, a bit more minimalist so elements are easier to recognize, less detail, core foundational shapes (Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-round-5/frame-2.png",
         "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
@@ -2622,7 +2647,7 @@
         "round": "kitchen island flat graphic style 3",
         "date": "2026-12-17",
         "concept": "Josh: spin off flat graphic style 2 frame 8, a wide variety of larger messes on the kitchen island counter, same style (Dec 17 2026)",
-        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-flat-graphic-2-8.png",
+        "source": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-2/frame-8.png",
         "model": "gemini-3.1-flash-image-preview",
         "aspect": "1:1",
         "frames": 9,
@@ -2641,6 +2666,33 @@
           "2",
           "4",
           "8"
+        ],
+        "josh_notes": "Josh paired 9 with Deluge flat graphic 2 and asked both to meet in the middle on detail (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island flat graphic style 4",
+        "date": "2026-12-17",
+        "concept": "Josh: kitchen flat graphic 3 frame 9 and Deluge flat graphic frame 2 as a set. The boombox has more detail, so the kitchen tries slightly more detail to meet it in the middle (Dec 17 2026)",
+        "source": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-4/source-flat-graphic-3-frame-9.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "directions": [
+          "A one step more (1 to 3)",
+          "B two steps more (4 to 6)",
+          "C match the boombox as a detail ref (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-4/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-4/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "472:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-4-board.png",
+        "pairs_with": "Deluge flat graphic experiment 2, board 472:1961",
+        "claude_picks": [
+          "5",
+          "2",
+          "6"
         ],
         "josh_notes": ""
       }
@@ -2746,7 +2798,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Flat graphic style 3 (Dec 17 2026), bigger island messes on frame 8, board 470:14. Waiting on Josh's pick",
+    "kitchen_status": "Flat graphic style 4 (Dec 17 2026), kitchen with a little more detail to match the Deluge boombox, board 472:14. Still early experimenting, nothing locked (Josh)",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",
