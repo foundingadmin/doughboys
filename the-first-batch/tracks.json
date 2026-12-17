@@ -2336,6 +2336,43 @@
           "8",
           "3"
         ],
+        "josh_notes": "Josh asked for nine frames with just some of the devices, the ones that make sense for the scene (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 2",
+        "date": "2026-12-17",
+        "concept": "Josh: build 9 that have just SOME of the devices from the track covers that make sense for the scene (Dec 17 2026). Each frame two to four devices telling one story",
+        "refs": [
+          "the-first-batch/reference/00-album/kitchen-island-ref-josh.webp",
+          "the-first-batch/reference/00-album/kitchen-island-covers-grid.jpg"
+        ],
+        "method": "round 1 direction B (reference edit plus the cover grid), one frame per subset",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "frames_numbered": [
+          "1 the reference three: boombox, TV VCR, Walkman",
+          "2 radio morning: boombox, clock radio, Walkman",
+          "3 after school: TV VCR, pet, console",
+          "4 parents' kitchen: boombox, TV VCR, clock radio",
+          "5 kids' pockets: Walkman, pet, console, Talkboy",
+          "6 round 1 frame 5 thinned: boombox, TV VCR, pet, console",
+          "7 only tapes: boombox, Walkman, Talkboy",
+          "8 one quiet pour: boombox, Walkman",
+          "9 four corners: TV VCR, clock radio, pet, Talkboy"
+        ],
+        "left_out": "turntable and tower PC in every frame, they do not belong in a 1995 kitchen",
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-2/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "457:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r2-board.png",
+        "claude_picks": [
+          "3",
+          "7",
+          "8"
+        ],
         "josh_notes": ""
       }
     ],
@@ -2440,7 +2477,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Island round 1 (Dec 17 2026): nine Flash frames on board 455:14, Josh's reference kitchen with all nine track devices and their cover dough. Waiting on Josh's pick",
+    "kitchen_status": "Island round 2 (Dec 17 2026): nine Flash frames with two to four devices each on board 457:14. Waiting on Josh's pick",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",

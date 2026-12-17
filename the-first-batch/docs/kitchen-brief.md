@@ -152,3 +152,7 @@ Josh's new reference (`reference/00-album/kitchen-island-ref-josh.webp`): a 1995
 
 - Nine Flash frames on [board 455:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=455-14) on the Album Cover page. A edit of the reference (1 to 3), B the reference plus a 3 by 3 grid of the nine covers as a second ref (4 to 6), C text only and a little wider (7 to 9). Prompts in `prompts/explore/album/kitchen-island-round-1/`.
 - Claude picks 5, then 8 and 3. The cover grid ref is what makes the devices match their covers. Straight on, the island still reads as the reference's bar; an angled camera (3, 8) sells it as an island.
+
+## Island round 2 · Dec 17 2026
+
+Josh: "build 9 that have just SOME of the devices from the track covers that make sense for the scene." Nine frames on [board 457:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=457-14), each two to four devices telling one story (the reference three, radio morning, after school, parents' kitchen, kids' pockets, round 1 frame 5 thinned, only tapes, one quiet pour, four corners). The turntable and tower PC sit out every frame, they don't belong in a 1995 kitchen. Claude picks 3 (after school), then 7 and 8.
