@@ -126,15 +126,16 @@
         ],
         "prompts": "the-first-batch/prompts/explore/01-deluge/flat-graphic-1/",
         "contact_sheet": "the-first-batch/explore/01-deluge/flat-graphic-1/contact-sheet.jpg",
-        "figma_page": "114:4",
-        "figma_board": "469:1911",
+        "figma_page": "409:15501",
+        "figma_board": "471:2757",
         "review": "the-first-batch/review/01-deluge/figma-flat-graphic-1-board.png",
         "claude_picks": [
           "6",
           "3",
           "5"
         ],
-        "josh_notes": "Josh paired frame 2 with kitchen flat graphic 3 frame 9, then with kitchen 4 frame 5: the boombox is good, he likes the almost halftone distressed pattern in the speakers (Dec 17 2026)"
+        "josh_notes": "Josh paired frame 2 with kitchen flat graphic 3 frame 9, then with kitchen 4 frame 5: the boombox is good, he likes the almost halftone distressed pattern in the speakers (Dec 17 2026)",
+        "note": "Josh moved it to the Cover Art page with new id 471:2757 (was 469:1911 on Track Covers)"
       },
       "flat_graphic_experiment_2": {
         "date": "2026-12-17",
@@ -150,8 +151,8 @@
         ],
         "prompts": "the-first-batch/prompts/explore/01-deluge/flat-graphic-2/",
         "contact_sheet": "the-first-batch/explore/01-deluge/flat-graphic-2/contact-sheet.jpg",
-        "figma_page": "114:4",
-        "figma_board": "472:1961",
+        "figma_page": "409:15501",
+        "figma_board": "471:2792",
         "review": "the-first-batch/review/01-deluge/figma-flat-graphic-2-board.png",
         "pairs_with": "kitchen flat graphic style 4, board 472:14",
         "claude_picks": [
@@ -159,7 +160,8 @@
           "2",
           "5"
         ],
-        "josh_notes": ""
+        "josh_notes": "",
+        "note": "Josh moved it to the Cover Art page with new id 471:2792 (was 472:1961 on Track Covers)"
       }
     },
     {
@@ -366,7 +368,30 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Bright Heat With a Shadow in It"
+      "subhead_mood_line": "Bright Heat With a Shadow in It",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for the cover images in the new flat graphic style, matching the density and texture of Deluge flat graphic frame 2 and kitchen 4 frame 5 (Dec 17 2026). Walkman recolored Grape #8E74B7 (Josh asked for Bondi purple, read as Grape, the only purple, to confirm)",
+        "source": "the-first-batch/reference/02-spice/02-spice-cover-source-for-flat-graphic.png",
+        "style_refs": [
+          "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+          "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/source-flat-graphic-4-frame-5.png"
+        ],
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/02-spice/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/02-spice/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "475:1911",
+        "review": "the-first-batch/review/02-spice/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "1",
+          "5",
+          "8"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "03",
@@ -664,7 +689,30 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": null,
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Six Minutes of Turning It Over"
+      "subhead_mood_line": "Six Minutes of Turning It Over",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: boards for the cover images in the new flat graphic style, matching the density and texture of Deluge flat graphic frame 2 and kitchen 4 frame 5 (Dec 17 2026). Bubblegum ground in tints and shades, Paper plinth",
+        "source": "the-first-batch/reference/03-bopkins/03-bopkins-cover-source-for-flat-graphic.png",
+        "style_refs": [
+          "the-first-batch/explore/01-deluge/flat-graphic-2/source-flat-graphic-1-frame-2.png",
+          "the-first-batch/explore/00-album/kitchen-island-flat-graphic-5/source-flat-graphic-4-frame-5.png"
+        ],
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/03-bopkins/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/03-bopkins/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "475:1961",
+        "review": "the-first-batch/review/03-bopkins/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "4",
+          "1",
+          "6"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "04",
@@ -2727,7 +2775,7 @@
           "4",
           "7"
         ],
-        "josh_notes": ""
+        "josh_notes": "Josh moved on to the flat graphic track covers (Spice, Bopkins) with the same density (Dec 17 2026)"
       }
     ],
     "pick": {
