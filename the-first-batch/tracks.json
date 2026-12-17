@@ -3138,6 +3138,17 @@
       "my_pick": 2,
       "runner_up": 5,
       "status": "waiting on Josh's pick, nothing locked"
+    },
+    "kitchen_island_flat_graphic_9": {
+      "date": "Dec 17 2026",
+      "board": "490:1960",
+      "source": "work/00-album/kitchen-island-flat-graphic-8/flash/03.png (frame 18)",
+      "model": "gemini-3.1-flash-image-preview",
+      "frames": 3,
+      "cost_usd": 0.2,
+      "prompt": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-9/drips.md",
+      "my_pick": 2,
+      "status": "waiting on Josh: keep 18 or take edit 2"
     }
   },
   "album_runtime": "43:02",
@@ -3251,7 +3262,7 @@
         "07-boombap": "favorite",
         "08-mancub": "favorite",
         "09-show-me-your-love": "dough pours frame 1 (Lite), Josh Dec 17 2026; file in set-dec17 replaced",
-        "00-album": "kitchen round 7 frame 2"
+        "00-album": "kitchen round 8 frame 18 (Josh: closest), file in set-dec17 replaced"
       },
       "josh_tile_ground_dE": {
         "02-spice": 1.5,
@@ -3293,7 +3304,7 @@
       "josh": {
         "09-show-me-your-love": 1,
         "06-determinator": "none: the dough looks like it comes out of the screen, not the VHS slot",
-        "00-album": "no call yet"
+        "00-album": "18 is closest"
       }
     },
     "determinator_vhs_slot": {

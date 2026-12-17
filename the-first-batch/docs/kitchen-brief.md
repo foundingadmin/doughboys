@@ -196,3 +196,5 @@ Flat graphic style 6 (Dec 17 2026). Josh's favorites pass: Tangerine cabinets li
 Flat graphic style 7 (Dec 17 2026). Josh loved round 6 frame 7 but no red anywhere: all nine colors in equal balance. Color only edits of frame 7 on [board 484:1960](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=484-1960): A Cherry back wall, B Cherry tile backsplash and range, C Cherry accents with a Bondi back wall. Claude picks 2, runner up 5. The Tangerine cabinets and Butter walls stay the biggest fields at about 20 percent each.
 
 Flat graphic style 8 (Dec 17 2026). Josh: the set's dough texture in the kitchen too. Dough only edits of round 7 frame 2 with the three pour ref sheet, on [board 488:1960](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=488-1960) row 3. Claude picks 18, runner up 16.
+
+Flat graphic style 9 (Dec 17 2026). Josh: 18 is closest, logged in the set. One push from 18: the thin batter drips on the bowl tower become heavy dough ropes with swoops, the slab gets folded edges. [Board 490:1960](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=490-1960), Claude picks edit 2.
