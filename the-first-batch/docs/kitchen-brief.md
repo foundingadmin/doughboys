@@ -172,3 +172,13 @@ Josh picked round 4 frame 2, the mid bake close on the island (locked as `assets
 ## Island art styles 1 · Dec 17 2026
 
 Josh: the scene "in various art styles. One of them like the rugrats tv show kitchen style. Using the album brand colors." Round 5 frame 2 is locked as `assets/photos/00-album/00-album-kitchen-island-source-r5-2.png` and redrawn as nine frames on [board 463:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=463-14): three 90s Saturday morning cartoon (the show's look described as traits, no characters, never named in the prompt), then claymation, risograph, 70s cookbook gouache, mid century flat vector, 16 bit pixel art and paper cut collage. Colors locked to the album palette with a role for each hex. Claude picks 5 (risograph), then 2 (closest cartoon) and 7 (flat vector). The cartoon frames came out too tidy, the next cartoon round needs wobblier lines and a skewed room.
+
+## Style boards from Josh's references · Dec 17 2026
+
+Josh sent three style references and asked for the scene in each, "use only our brand colors, and use all of them." Each style ref is passed after the source with "for style only, do not copy its people, room or objects." Refs live in `reference/00-album/`.
+
+- **Cartoon kitchen** ([board 466:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=466-14)): the line, specks, diamond tile and arched doorways carried over. The direction in the reference's own colors was dropped once Josh asked for brand colors only. Claude picks 4, then 1 and 7.
+- **Flat mid century graphic** ([board 466:64](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=466-64)): no outlines, patterns, hard Ink shadows, all nine colors. Claude picks 6, then 4 and 1.
+- **Grain and gradient editorial** ([board 467:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=467-14)): soft gradients under heavy grain, afternoon, dusk and big shape takes. Claude picks 5 (dusk, the memory dimming), then 3 and 9.
+
+Rule from Josh, Dec 17 2026: in style rounds use only the album colors (nine track colors, Dough, Paper, Ink) and use all nine.

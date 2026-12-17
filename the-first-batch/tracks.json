@@ -2480,6 +2480,92 @@
           "7"
         ],
         "josh_notes": ""
+      },
+      {
+        "round": "kitchen island cartoon style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's cartoon kitchen reference as a style ref (style only), brand colors only (Josh, Dec 17 2026). The reference colors direction was dropped after Josh asked for brand colors only",
+        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-cartoon-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "frames_run": 12,
+        "cost_usd": 0.8,
+        "directions": [
+          "A album palette (1 to 3)",
+          "B album palette pushed wobblier (4 to 6)",
+          "C album palette, fisheye ask (7 to 9)",
+          "dropped: reference colors"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-cartoon-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-cartoon-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "466:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-cartoon-1-board.png",
+        "claude_picks": [
+          "4",
+          "1",
+          "7"
+        ],
+        "josh_notes": ""
+      },
+      {
+        "round": "kitchen island flat graphic style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's flat mid century illustration as a style ref, only the brand colors and all of them (Josh, Dec 17 2026)",
+        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "style_ref": "the-first-batch/reference/00-album/kitchen-flat-graphic-style-ref-josh.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A same view (1 to 3)",
+          "B poster crop ask (4 to 6)",
+          "C flattened planes ask (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "466:64",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-flat-graphic-1-board.png",
+        "claude_picks": [
+          "6",
+          "4",
+          "1"
+        ],
+        "josh_notes": ""
+      },
+      {
+        "round": "kitchen island grain gradient style 1",
+        "date": "2026-12-17",
+        "concept": "Josh's two grain and gradient editorial illustrations as style refs, only the brand colors and all of them (Josh, Dec 17 2026)",
+        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-source-r5-2.png",
+        "style_refs": [
+          "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-a.png",
+          "the-first-batch/reference/00-album/kitchen-grain-gradient-style-ref-josh-b.png"
+        ],
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A afternoon, same view (1 to 3)",
+          "B dusk glow (4 to 6)",
+          "C big shapes (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-grain-gradient-1/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-grain-gradient-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "467:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-grain-gradient-1-board.png",
+        "claude_picks": [
+          "5",
+          "3",
+          "9"
+        ],
+        "josh_notes": ""
       }
     ],
     "pick": {
@@ -2583,7 +2669,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Island art styles 1 (Dec 17 2026): round 5 frame 2 in seven styles, album palette, board 463:14. Waiting on Josh's picks",
+    "kitchen_status": "Three style boards from Josh's references, Dec 17 2026: cartoon 466:14, flat graphic 466:64, grain and gradient 467:14. All brand colors only. Waiting on Josh's picks",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",
