@@ -3103,6 +3103,26 @@
         "post": "13rYuj6BRnyIuBUrJpSdRiKTw51cS3JLJ",
         "story": "11nG8yIJe7VFHvgCd0Id-I4Lts5QtqOtX"
       }
+    },
+    "kitchen_island_flat_graphic_6": {
+      "date": "Dec 17 2026",
+      "board": "483:2117",
+      "model": "gemini-3.1-flash-lite-image",
+      "frames": 9,
+      "cost_usd": 0.3,
+      "prompts": "the-first-batch/prompts/explore/album/kitchen-island-flat-graphic-6/",
+      "directions": [
+        "A Lime counter",
+        "B Butter counter",
+        "C Grape counter"
+      ],
+      "my_picks": [
+        3,
+        9
+      ],
+      "runner_up": 2,
+      "misses": "bowls went dough beige on 1,4,5,6,8; range grey on 1,5; wall Butter on 7; cookies only partly messy",
+      "status": "waiting on Josh's pick, nothing locked"
     }
   },
   "album_runtime": "43:02",
@@ -3179,6 +3199,26 @@
       "07-boombap": "17",
       "08-mancub": "20",
       "09-show-me-your-love": "22"
+    },
+    "brand_hex_swoops_2": {
+      "date": "Dec 17 2026",
+      "board": "483:1960",
+      "model": "gemini-3.1-flash-lite-image",
+      "frames": 24,
+      "cost_usd": 0.81,
+      "ground_match": "pipeline/ground_match.py shifts each backdrop and floor to the exact brand hex in Lab; backdrop delta E now 0.5 or less on every frame (before: up to 14.4 on Show Me Your Love). SMYL ran with --tol 9 --floor-shift 0.35",
+      "prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-swoops-2/swoops.md",
+      "my_picks": {
+        "02-spice": 2,
+        "03-bopkins": 5,
+        "04-suavecita": 7,
+        "05-traycee": 11,
+        "06-determinator": 14,
+        "07-boombap": 17,
+        "08-mancub": 21,
+        "09-show-me-your-love": 24
+      },
+      "status": "waiting on Josh's picks, nothing locked"
     }
   }
 }
