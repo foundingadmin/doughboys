@@ -390,6 +390,25 @@
           "5",
           "8"
         ],
+        "josh_notes": "Josh: the background needs to be purple too (Dec 17 2026)"
+      },
+      "flat_graphic_experiment_2": {
+        "date": "2026-12-17",
+        "ask": "Josh: the background needs to be purple too (Dec 17 2026). Monochrome Grape ground in tints, Walkman Grape, Tangerine headphones",
+        "source": "the-first-batch/reference/02-spice/02-spice-cover-source-for-flat-graphic.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/02-spice/flat-graphic-2/",
+        "contact_sheet": "the-first-batch/explore/02-spice/flat-graphic-2/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "476:1911",
+        "review": "the-first-batch/review/02-spice/figma-flat-graphic-2-board.png",
+        "claude_picks": [
+          "3",
+          "1",
+          "5"
+        ],
         "josh_notes": ""
       }
     },
