@@ -2398,6 +2398,32 @@
           "2",
           "3"
         ],
+        "josh_notes": "Josh took 2 as the base for round 4 (Dec 17 2026)"
+      },
+      {
+        "round": "kitchen island 4",
+        "date": "2026-12-17",
+        "concept": "Josh: a cheap board of island round 3 frame 2 without the crayon drawings on the fridge, with varying scenes of messy baking materials on the island (Dec 17 2026)",
+        "source": "the-first-batch/assets/photos/00-album/00-album-kitchen-island-base-r3-2.png",
+        "model": "gemini-3.1-flash-image-preview",
+        "aspect": "1:1",
+        "frames": 9,
+        "cost_usd": 0.6,
+        "directions": [
+          "A mid bake (1 to 3)",
+          "B flour storm (4 to 6)",
+          "C quiet aftermath (7 to 9)"
+        ],
+        "prompts": "the-first-batch/prompts/explore/album/kitchen-island-round-4/",
+        "contact_sheet": "the-first-batch/explore/00-album/kitchen-island-round-4/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "460:14",
+        "review": "the-first-batch/review/00-album/figma-kitchen-island-r4-board.png",
+        "claude_picks": [
+          "6",
+          "4",
+          "3"
+        ],
         "josh_notes": ""
       }
     ],
@@ -2502,7 +2528,7 @@
       "archive": "1kfAFybiGrKcoBdxdqpTP0mdarUfiOnuu"
     },
     "kitchen_brief": "the-first-batch/docs/kitchen-brief.md",
-    "kitchen_status": "Island round 3 (Dec 17 2026): round 2 frame 4 with the island clock removed, three Flash edits on board 459:14. Waiting on Josh's pick",
+    "kitchen_status": "Island round 4 (Dec 17 2026): round 3 frame 2 with the fridge drawings off and nine baking mess variations on board 460:14. Waiting on Josh's pick",
     "release_set": {
       "figma_page": "409:15501",
       "section": "444:63",

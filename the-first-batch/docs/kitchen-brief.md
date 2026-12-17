@@ -160,3 +160,7 @@ Josh: "build 9 that have just SOME of the devices from the track covers that mak
 ## Island round 3 · Dec 17 2026
 
 Josh picked round 2 frame 4, parents' kitchen: "4, but remove the clock on the kitchen island." Three Flash edits on [board 459:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=459-14). All three removed it cleanly. The sill clock radio stays, so the set is boombox, TV VCR and clock radio. Claude picks 2, the least drift from frame 4.
+
+## Island round 4 · Dec 17 2026
+
+Josh locked round 3 frame 2 (`assets/photos/00-album/00-album-kitchen-island-base-r3-2.png`) and asked for a cheap board of it without the crayon drawings on the fridge, with varying scenes of messy baking materials on the island. Nine Flash edits on [board 460:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=460-14) in three mess levels: A mid bake, B flour storm, C quiet aftermath. Drawings gone on all nine, magnets kept. Claude picks 6 (flour storm, cookie tray centered, bowls in teal, grape and butter yellow), then 4 and 3. This lifts the brief's "cookies as a single tray, not clutter" rule for the island rounds (Josh, Dec 17 2026).
