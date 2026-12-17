@@ -182,3 +182,5 @@ Josh sent three style references and asked for the scene in each, "use only our 
 - **Grain and gradient editorial** ([board 467:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=467-14)): soft gradients under heavy grain, afternoon, dusk and big shape takes. Claude picks 5 (dusk, the memory dimming), then 3 and 9.
 
 Rule from Josh, Dec 17 2026: in style rounds use only the album colors (nine track colors, Dough, Paper, Ink) and use all nine.
+
+Flat graphic style 2 (Dec 17 2026). Josh: "the flat graphic style is pretty rad", more minimalist, less detail, core foundational shapes. [Board 468:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=468-14): same layout simplified, fewer objects, pure shapes. Claude picks 5 (Bubblegum walls, Butter island, only the key objects), then 4 and 7.
