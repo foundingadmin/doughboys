@@ -951,7 +951,46 @@
       "composers": "Titus, Chuk, Jon, Wiley, Aaron",
       "lyricist": "Jon",
       "producer": "Chillsbury Doughboys",
-      "subhead_mood_line": "Soft Spoken, Then Not at All"
+      "subhead_mood_line": "Soft Spoken, Then Not at All",
+      "flat_graphic_experiment": {
+        "date": "2026-12-17",
+        "ask": "Josh: the digital pet in Cherry (Josh said Bondi red, read as Cherry) with less dough (Dec 17 2026)",
+        "source": "the-first-batch/assets/photos/04-suavecita/04-suavecita-source-i4-figma.jpg",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-1/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-1/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "478:1960",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-1-board.png",
+        "claude_picks": [
+          "7",
+          "2",
+          "4"
+        ],
+        "josh_notes": ""
+      },
+      "flat_graphic_calculator": {
+        "date": "2026-12-17",
+        "ask": "Josh: another red cover option, a 90s Texas Instruments style scientific calculator, as an alternative to the digital pet (Dec 17 2026). Drawn generic, no brand",
+        "style_ref": "the-first-batch/reference/flat-graphic-set/style-bible.png",
+        "model": "gemini-3.1-flash-lite-image",
+        "frames": 9,
+        "cost_usd": 0.3,
+        "prompts": "the-first-batch/prompts/explore/04-suavecita/flat-graphic-calculator/",
+        "contact_sheet": "the-first-batch/explore/04-suavecita/flat-graphic-calculator/contact-sheet.jpg",
+        "figma_page": "409:15501",
+        "figma_board": "478:2197",
+        "review": "the-first-batch/review/04-suavecita/figma-flat-graphic-calculator-board.png",
+        "claude_picks": [
+          "5",
+          "9",
+          "3"
+        ],
+        "josh_notes": ""
+      }
     },
     {
       "n": "05",
@@ -3044,5 +3083,29 @@
     "model": "gemini-3.1-flash-lite-image",
     "since": "2026-12-17",
     "why": "Josh asked for cheaper low res frames. Lite is $0.0336 per 1K frame against $0.067 for Flash, half the cost. Flash at 512 is $0.045. Pricing checked on ai.google.dev Dec 17 2026"
+  },
+  "flat_graphic_set": {
+    "date": "2026-12-17",
+    "josh": "these are sick! ... I love the texture on the tv vcr combo. The clear lid on the vinyl player. the texture in the boom box speakers. the texture around the screen on the portable gaming system (Dec 17 2026)",
+    "current_picks": "the-first-batch/reference/flat-graphic-set/pick-NN-track.png (Josh's eight picks, Dec 17 2026)",
+    "style_bible": "the-first-batch/reference/flat-graphic-set/style-bible.png (TV, boombox, TV dough crop, Josh's close-ups of the console bezel halftone, turntable lid speckle, Traycee screen and speaker halftone)",
+    "dough_language": "flat Dough #E9D3A8, three or four soft darker Dough cells, a thin darker underside, a soft flat shadow",
+    "texture_language": "a gradient halftone dot screen that fades out, a fine speckle fade on one edge, two or three spots per cover",
+    "cohesion_board": "478:2010",
+    "cohesion_review": "the-first-batch/review/00-set/figma-flat-graphic-cohesion-board.png",
+    "cohesion_contact_sheet": "the-first-batch/explore/00-set/flat-graphic-cohesion/contact-sheet.jpg",
+    "cohesion_prompts": "the-first-batch/prompts/explore/NN-track/flat-graphic-cohesion/cohesion.md",
+    "cohesion_cost_usd": 0.8,
+    "claude_picks": {
+      "01-deluge": "2",
+      "02-spice": "4",
+      "03-bopkins": "8",
+      "05-traycee": "12",
+      "06-determinator": "13",
+      "07-boombap": "16",
+      "08-mancub": "19",
+      "09-show-me-your-love": "23"
+    },
+    "josh_notes": ""
   }
 }
