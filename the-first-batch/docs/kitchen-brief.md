@@ -168,3 +168,7 @@ Josh locked round 3 frame 2 (`assets/photos/00-album/00-album-kitchen-island-bas
 ## Island round 5 · Dec 17 2026
 
 Josh picked round 4 frame 2, the mid bake close on the island (locked as `assets/photos/00-album/00-album-kitchen-island-source-r4-2.png`). Three Flash edits on [board 462:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=462-14) blank the butter wrapper and the hand mixer badge. All three cleared the text. Claude picks 2: 1 turned the TV to static, 3 bleached the butter white. Next is a 4K, only after Josh's written yes.
+
+## Island art styles 1 · Dec 17 2026
+
+Josh: the scene "in various art styles. One of them like the rugrats tv show kitchen style. Using the album brand colors." Round 5 frame 2 is locked as `assets/photos/00-album/00-album-kitchen-island-source-r5-2.png` and redrawn as nine frames on [board 463:14](https://www.figma.com/design/lcNDgyPE02C9Ldw8n2THee?node-id=463-14): three 90s Saturday morning cartoon (the show's look described as traits, no characters, never named in the prompt), then claymation, risograph, 70s cookbook gouache, mid century flat vector, 16 bit pixel art and paper cut collage. Colors locked to the album palette with a role for each hex. Claude picks 5 (risograph), then 2 (closest cartoon) and 7 (flat vector). The cartoon frames came out too tidy, the next cartoon round needs wobblier lines and a skewed room.
